@@ -1,1830 +1,2587 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ex Creatio — Bio-Inspired Innovation from Nature</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ex Creatio — Bio-Inspired Innovation from Nature</title>
 
-  <!-- SEO -->
-  <meta name="description" content="Ex Creatio pioneers bio-inspired Passive Morphing technology for maritime decarbonization, air transport efficiency, and renewable energy. Patented in France, USA, and China.">
-  <meta name="keywords" content="Ex Creatio, passive morphing, maritime decarbonization, biomimicry, bio-inspired technology, fuel efficiency, CO2 reduction, ship decarbonization, wind turbine, IMO 2030">
-  <meta name="author" content="Ex Creatio">
-  <meta name="robots" content="index, follow">
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Ex Creatio pioneers bio-inspired Passive Morphing technology for maritime decarbonization, air transport efficiency, and renewable energy. Patented in France, USA, and China."
+    />
+    <meta
+      name="keywords"
+      content="Ex Creatio, passive morphing, maritime decarbonization, biomimicry, bio-inspired technology, fuel efficiency, CO2 reduction, ship decarbonization, wind turbine, IMO 2030"
+    />
+    <meta name="author" content="Ex Creatio" />
+    <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Ex Creatio — Innovation from Nature">
-  <meta property="og:description" content="Bio-inspired Passive Morphing technology revolutionizing maritime transport, air travel, and renewable energy through biomimicry.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ex Creatio — Innovation from Nature" />
+    <meta
+      property="og:description"
+      content="Bio-inspired Passive Morphing technology revolutionizing maritime transport, air travel, and renewable energy through biomimicry."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ex Creatio — Innovation from Nature">
-  <meta name="twitter:description" content="Passive Morphing technology: cut fuel consumption up to 10%, reduce CO₂, inspired by nature.">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ex Creatio — Innovation from Nature" />
+    <meta
+      name="twitter:description"
+      content="Passive Morphing technology: cut fuel consumption up to 10%, reduce CO₂, inspired by nature."
+    />
 
-  <!-- Canonical -->
-  <link rel="canonical" href="https://excreatio.com/">
+    <!-- Canonical -->
+    <link rel="canonical" href="https://excreatio.com/" />
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
 
-  <style>
-    /* ============================================================
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-QPCP96RNWK"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-QPCP96RNWK");
+    </script>
+
+    <style>
+      /* ============================================================
        RESET & ROOT
     ============================================================ */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-    :root {
-      --dark:   #0d1f14;
-      --deep:   #1c3423;
-      --green:  #304f39;
-      --accent: #6b9e73;
-      --light:  #8dc99a;
-      --cream:  #faecd3;
-      --white:  #ffffff;
-    }
+      :root {
+        --dark: #0d1f14;
+        --deep: #1c3423;
+        --green: #304f39;
+        --accent: #6b9e73;
+        --light: #8dc99a;
+        --cream: #faecd3;
+        --white: #ffffff;
+      }
 
-    html { scroll-behavior: smooth; }
+      html {
+        scroll-behavior: smooth;
+      }
 
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--deep);
-      color: var(--cream);
-      overflow-x: hidden;
-      line-height: 1.6;
-    }
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--deep);
+        color: var(--cream);
+        overflow-x: hidden;
+        line-height: 1.6;
+      }
 
-    /* ============================================================
+      /* ============================================================
        TYPOGRAPHY UTILITIES
     ============================================================ */
-    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Playfair Display", serif;
+      }
 
-    .section-tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--light);
-      margin-bottom: 0.9rem;
-    }
+      .section-tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--light);
+        margin-bottom: 0.9rem;
+      }
 
-    .section-title {
-      font-size: clamp(1.9rem, 4vw, 3rem);
-      line-height: 1.15;
-      margin-bottom: 1rem;
-    }
+      .section-title {
+        font-size: clamp(1.9rem, 4vw, 3rem);
+        line-height: 1.15;
+        margin-bottom: 1rem;
+      }
 
-    .divider {
-      width: 52px;
-      height: 3px;
-      background: linear-gradient(90deg, var(--accent), transparent);
-      margin-bottom: 2rem;
-      border-radius: 2px;
-    }
+      .divider {
+        width: 52px;
+        height: 3px;
+        background: linear-gradient(90deg, var(--accent), transparent);
+        margin-bottom: 2rem;
+        border-radius: 2px;
+      }
 
-    /* ============================================================
+      /* ============================================================
        LAYOUT
     ============================================================ */
-    .container {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
+      .container {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
 
-    section { padding: 6rem 1.5rem; }
+      section {
+        padding: 6rem 1.5rem;
+      }
 
-    /* ============================================================
+      /* ============================================================
        NAVIGATION
     ============================================================ */
-    #navbar {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
-      padding: 1.2rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      transition: background 0.35s, backdrop-filter 0.35s, box-shadow 0.35s;
-    }
+      #navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        padding: 1.2rem 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        transition:
+          background 0.35s,
+          backdrop-filter 0.35s,
+          box-shadow 0.35s;
+      }
 
-    #navbar.scrolled {
-      background: rgba(13, 31, 20, 0.94);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 2px 24px rgba(0,0,0,0.35);
-    }
+      #navbar.scrolled {
+        background: rgba(13, 31, 20, 0.94);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+      }
 
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-      flex-shrink: 0;
-    }
-    .nav-logo img {
-      height: 38px;
-      width: auto;
-      display: block;
-    }
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        flex-shrink: 0;
+      }
+      .nav-logo img {
+        height: 38px;
+        width: auto;
+        display: block;
+      }
 
-    .nav-links {
-      display: flex;
-      gap: 2rem;
-      list-style: none;
-    }
+      .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+      }
 
-    .nav-links a {
-      color: rgba(250,236,211,0.8);
-      text-decoration: none;
-      font-size: 0.875rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--cream); }
+      .nav-links a {
+        color: rgba(250, 236, 211, 0.8);
+        text-decoration: none;
+        font-size: 0.875rem;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--cream);
+      }
 
-    .nav-cta {
-      background: var(--cream) !important;
-      color: var(--dark) !important;
-      padding: 0.45rem 1.2rem;
-      border-radius: 50px;
-      font-weight: 600 !important;
-      transition: transform 0.2s, box-shadow 0.2s !important;
-    }
-    .nav-cta:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(250,236,211,0.25);
-    }
+      .nav-cta {
+        background: var(--cream) !important;
+        color: var(--dark) !important;
+        padding: 0.45rem 1.2rem;
+        border-radius: 50px;
+        font-weight: 600 !important;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s !important;
+      }
+      .nav-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(250, 236, 211, 0.25);
+      }
 
-    /* Hamburger */
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      z-index: 1100;
-      padding: 4px;
-    }
-    .hamburger span {
-      display: block;
-      width: 24px; height: 2px;
-      background: var(--cream);
-      border-radius: 2px;
-      transition: transform 0.3s, opacity 0.3s;
-    }
-    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .hamburger.open span:nth-child(2) { opacity: 0; }
-    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+      /* Hamburger */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        z-index: 1100;
+        padding: 4px;
+      }
+      .hamburger span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: var(--cream);
+        border-radius: 2px;
+        transition:
+          transform 0.3s,
+          opacity 0.3s;
+      }
+      .hamburger.open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+      .hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .hamburger.open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
 
-    /* Mobile overlay */
-    .nav-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(13, 31, 20, 0.98);
-      z-index: 1050;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 2rem;
-    }
-    .nav-overlay.open { display: flex; }
-    .nav-overlay a {
-      color: var(--cream);
-      text-decoration: none;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.6rem;
-      transition: color 0.2s;
-    }
-    .nav-overlay a:hover { color: var(--light); }
+      /* Mobile overlay */
+      .nav-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(13, 31, 20, 0.98);
+        z-index: 1050;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+      }
+      .nav-overlay.open {
+        display: flex;
+      }
+      .nav-overlay a {
+        color: var(--cream);
+        text-decoration: none;
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        transition: color 0.2s;
+      }
+      .nav-overlay a:hover {
+        color: var(--light);
+      }
 
-    /* ============================================================
+      /* ============================================================
        HERO
     ============================================================ */
-    #hero {
-      min-height: 100vh;
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      background: radial-gradient(ellipse at 30% 40%, #1e3d28 0%, var(--dark) 70%);
-    }
+      #hero {
+        min-height: 100vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        background: radial-gradient(
+          ellipse at 30% 40%,
+          #1e3d28 0%,
+          var(--dark) 70%
+        );
+      }
 
-    #hero-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%; height: 100%;
-    }
+      #hero-canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
 
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      padding: 2rem;
-      max-width: 880px;
-    }
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 2rem;
+        max-width: 880px;
+      }
 
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: rgba(107,158,115,0.15);
-      border: 1px solid rgba(107,158,115,0.35);
-      color: var(--light);
-      padding: 0.4rem 1rem;
-      border-radius: 50px;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 1.8rem;
-    }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: rgba(107, 158, 115, 0.15);
+        border: 1px solid rgba(107, 158, 115, 0.35);
+        color: var(--light);
+        padding: 0.4rem 1rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 1.8rem;
+      }
 
-    .hero-badge::before {
-      content: '';
-      width: 7px; height: 7px;
-      border-radius: 50%;
-      background: var(--light);
-      animation: pulse 2s ease-in-out infinite;
-    }
+      .hero-badge::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--light);
+        animation: pulse 2s ease-in-out infinite;
+      }
 
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.7); }
-    }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.5;
+          transform: scale(0.7);
+        }
+      }
 
-    .hero-title {
-      font-size: clamp(2.8rem, 7vw, 5.5rem);
-      line-height: 1.05;
-      color: var(--cream);
-      margin-bottom: 1.5rem;
-      font-weight: 700;
-    }
-    .hero-title em {
-      font-style: normal;
-      color: var(--light);
-    }
+      .hero-title {
+        font-size: clamp(2.8rem, 7vw, 5.5rem);
+        line-height: 1.05;
+        color: var(--cream);
+        margin-bottom: 1.5rem;
+        font-weight: 700;
+      }
+      .hero-title em {
+        font-style: normal;
+        color: var(--light);
+      }
 
-    .hero-sub {
-      font-size: clamp(1rem, 2vw, 1.15rem);
-      color: rgba(250,236,211,0.7);
-      max-width: 580px;
-      margin: 0 auto 2.8rem;
-      font-weight: 300;
-      line-height: 1.75;
-    }
+      .hero-sub {
+        font-size: clamp(1rem, 2vw, 1.15rem);
+        color: rgba(250, 236, 211, 0.7);
+        max-width: 580px;
+        margin: 0 auto 2.8rem;
+        font-weight: 300;
+        line-height: 1.75;
+      }
 
-    .hero-btns {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
+      .hero-btns {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
 
-    .btn-primary {
-      background: var(--cream);
-      color: var(--dark);
-      padding: 0.85rem 2.2rem;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.925rem;
-      transition: transform 0.2s, box-shadow 0.2s;
-      border: none; cursor: pointer;
-      font-family: inherit;
-    }
-    .btn-primary:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 32px rgba(250,236,211,0.22);
-    }
+      .btn-primary {
+        background: var(--cream);
+        color: var(--dark);
+        padding: 0.85rem 2.2rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.925rem;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+        border: none;
+        cursor: pointer;
+        font-family: inherit;
+      }
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 32px rgba(250, 236, 211, 0.22);
+      }
 
-    .btn-outline {
-      border: 1.5px solid rgba(250,236,211,0.35);
-      color: var(--cream);
-      padding: 0.85rem 2.2rem;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 0.925rem;
-      transition: border-color 0.2s, background 0.2s;
-    }
-    .btn-outline:hover {
-      border-color: var(--cream);
-      background: rgba(250,236,211,0.08);
-    }
+      .btn-outline {
+        border: 1.5px solid rgba(250, 236, 211, 0.35);
+        color: var(--cream);
+        padding: 0.85rem 2.2rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.925rem;
+        transition:
+          border-color 0.2s,
+          background 0.2s;
+      }
+      .btn-outline:hover {
+        border-color: var(--cream);
+        background: rgba(250, 236, 211, 0.08);
+      }
 
-    /* Scroll mouse */
-    .scroll-hint {
-      position: absolute;
-      bottom: 2.2rem;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 2;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.4rem;
-      font-size: 0.7rem;
-      color: rgba(250,236,211,0.35);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
+      /* Scroll mouse */
+      .scroll-hint {
+        position: absolute;
+        bottom: 2.2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.4rem;
+        font-size: 0.7rem;
+        color: rgba(250, 236, 211, 0.35);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
 
-    .scroll-mouse {
-      width: 22px; height: 35px;
-      border: 1.5px solid rgba(250,236,211,0.3);
-      border-radius: 11px;
-      position: relative;
-    }
-    .scroll-mouse::after {
-      content: '';
-      position: absolute;
-      top: 5px; left: 50%;
-      transform: translateX(-50%);
-      width: 3px; height: 6px;
-      background: rgba(250,236,211,0.5);
-      border-radius: 2px;
-      animation: scrollBob 2s ease-in-out infinite;
-    }
-    @keyframes scrollBob {
-      0%   { top: 5px; opacity: 1; }
-      100% { top: 16px; opacity: 0; }
-    }
+      .scroll-mouse {
+        width: 22px;
+        height: 35px;
+        border: 1.5px solid rgba(250, 236, 211, 0.3);
+        border-radius: 11px;
+        position: relative;
+      }
+      .scroll-mouse::after {
+        content: "";
+        position: absolute;
+        top: 5px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 3px;
+        height: 6px;
+        background: rgba(250, 236, 211, 0.5);
+        border-radius: 2px;
+        animation: scrollBob 2s ease-in-out infinite;
+      }
+      @keyframes scrollBob {
+        0% {
+          top: 5px;
+          opacity: 1;
+        }
+        100% {
+          top: 16px;
+          opacity: 0;
+        }
+      }
 
-    /* ============================================================
+      /* ============================================================
        MARITIME
     ============================================================ */
-    #maritime {
-      background: var(--deep);
-      position: relative;
-      overflow: hidden;
-    }
+      #maritime {
+        background: var(--deep);
+        position: relative;
+        overflow: hidden;
+      }
 
-    /* Subtle wave line decoration */
-    #maritime::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, transparent, rgba(107,158,115,0.3), transparent);
-    }
+      /* Subtle wave line decoration */
+      #maritime::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(107, 158, 115, 0.3),
+          transparent
+        );
+      }
 
-    .maritime-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4.5rem;
-      align-items: center;
-    }
+      .maritime-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4.5rem;
+        align-items: center;
+      }
 
-    .maritime-text p {
-      color: rgba(250,236,211,0.75);
-      line-height: 1.85;
-      margin-bottom: 1.1rem;
-      font-size: 0.95rem;
-    }
+      .maritime-text p {
+        color: rgba(250, 236, 211, 0.75);
+        line-height: 1.85;
+        margin-bottom: 1.1rem;
+        font-size: 0.95rem;
+      }
 
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 1.5rem;
-    }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1.5rem;
+      }
 
-    .tag {
-      background: rgba(107,158,115,0.12);
-      border: 1px solid rgba(107,158,115,0.28);
-      color: var(--light);
-      padding: 0.35rem 0.9rem;
-      border-radius: 50px;
-      font-size: 0.78rem;
-      font-weight: 500;
-    }
+      .tag {
+        background: rgba(107, 158, 115, 0.12);
+        border: 1px solid rgba(107, 158, 115, 0.28);
+        color: var(--light);
+        padding: 0.35rem 0.9rem;
+        border-radius: 50px;
+        font-size: 0.78rem;
+        font-weight: 500;
+      }
 
-    /* Stats */
-    .stats-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.2rem;
-    }
+      /* Stats */
+      .stats-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.2rem;
+      }
 
-    .stat-card {
-      background: rgba(48,79,57,0.35);
-      border: 1px solid rgba(107,158,115,0.15);
-      border-radius: 18px;
-      padding: 1.6rem 1.4rem;
-      text-align: center;
-      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
-      cursor: default;
-    }
-    .stat-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 14px 36px rgba(0,0,0,0.3);
-      border-color: rgba(107,158,115,0.35);
-    }
+      .stat-card {
+        background: rgba(48, 79, 57, 0.35);
+        border: 1px solid rgba(107, 158, 115, 0.15);
+        border-radius: 18px;
+        padding: 1.6rem 1.4rem;
+        text-align: center;
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s,
+          border-color 0.3s;
+        cursor: default;
+      }
+      .stat-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.3);
+        border-color: rgba(107, 158, 115, 0.35);
+      }
 
-    .stat-number {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.4rem;
-      font-weight: 700;
-      color: var(--cream);
-      line-height: 1;
-    }
-    .stat-number em { color: var(--light); font-style: normal; }
+      .stat-number {
+        font-family: "Playfair Display", serif;
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--cream);
+        line-height: 1;
+      }
+      .stat-number em {
+        color: var(--light);
+        font-style: normal;
+      }
 
-    .stat-label {
-      font-size: 0.8rem;
-      color: rgba(250,236,211,0.55);
-      margin-top: 0.5rem;
-      line-height: 1.45;
-    }
+      .stat-label {
+        font-size: 0.8rem;
+        color: rgba(250, 236, 211, 0.55);
+        margin-top: 0.5rem;
+        line-height: 1.45;
+      }
 
-    /* ============================================================
+      /* ============================================================
        AIR TRANSPORT
     ============================================================ */
-    #air {
-      background: linear-gradient(180deg, #0d1f14 0%, #111f18 100%);
-    }
+      #air {
+        background: linear-gradient(180deg, #0d1f14 0%, #111f18 100%);
+      }
 
-    .section-center {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 3.5rem;
-    }
-    .section-center .divider { margin: 0 auto 2rem; }
-    .section-center p { color: rgba(250,236,211,0.7); font-size: 0.97rem; line-height: 1.8; }
+      .section-center {
+        text-align: center;
+        max-width: 680px;
+        margin: 0 auto 3.5rem;
+      }
+      .section-center .divider {
+        margin: 0 auto 2rem;
+      }
+      .section-center p {
+        color: rgba(250, 236, 211, 0.7);
+        font-size: 0.97rem;
+        line-height: 1.8;
+      }
 
-    .benefits-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1.2rem;
-    }
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.2rem;
+      }
 
-    .benefit-card {
-      background: rgba(48,79,57,0.3);
-      border: 1px solid rgba(107,158,115,0.12);
-      border-radius: 18px;
-      padding: 2rem 1.4rem;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      transition: transform 0.3s, border-color 0.3s;
-    }
-    .benefit-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 10%; right: 10%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--accent), transparent);
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-    .benefit-card:hover { transform: translateY(-6px); border-color: rgba(107,158,115,0.3); }
-    .benefit-card:hover::before { opacity: 1; }
+      .benefit-card {
+        background: rgba(48, 79, 57, 0.3);
+        border: 1px solid rgba(107, 158, 115, 0.12);
+        border-radius: 18px;
+        padding: 2rem 1.4rem;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        transition:
+          transform 0.3s,
+          border-color 0.3s;
+      }
+      .benefit-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 10%;
+        right: 10%;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--accent),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .benefit-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(107, 158, 115, 0.3);
+      }
+      .benefit-card:hover::before {
+        opacity: 1;
+      }
 
-    .benefit-icon {
-      font-size: 2rem;
-      margin-bottom: 0.8rem;
-      display: block;
-    }
+      .benefit-icon {
+        font-size: 2rem;
+        margin-bottom: 0.8rem;
+        display: block;
+      }
 
-    .benefit-value {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.1rem;
-      font-weight: 700;
-      color: var(--cream);
-      line-height: 1;
-    }
-    .benefit-value em { color: var(--light); font-style: normal; }
+      .benefit-value {
+        font-family: "Playfair Display", serif;
+        font-size: 2.1rem;
+        font-weight: 700;
+        color: var(--cream);
+        line-height: 1;
+      }
+      .benefit-value em {
+        color: var(--light);
+        font-style: normal;
+      }
 
-    .benefit-label {
-      font-size: 0.82rem;
-      color: rgba(250,236,211,0.6);
-      margin-top: 0.5rem;
-      line-height: 1.5;
-    }
+      .benefit-label {
+        font-size: 0.82rem;
+        color: rgba(250, 236, 211, 0.6);
+        margin-top: 0.5rem;
+        line-height: 1.5;
+      }
 
-    /* ============================================================
+      /* ============================================================
        RENEWABLE ENERGY  (cream bg)
     ============================================================ */
-    #renewable {
-      background: var(--cream);
-      color: var(--dark);
-    }
-    #renewable .section-tag { color: var(--green); }
-    #renewable .section-title { color: var(--dark); }
-    #renewable .divider { background: linear-gradient(90deg, var(--green), transparent); }
-    #renewable .tag { background: rgba(48,79,57,0.1); border-color: rgba(48,79,57,0.22); color: var(--green); }
+      #renewable {
+        background: var(--cream);
+        color: var(--dark);
+      }
+      #renewable .section-tag {
+        color: var(--green);
+      }
+      #renewable .section-title {
+        color: var(--dark);
+      }
+      #renewable .divider {
+        background: linear-gradient(90deg, var(--green), transparent);
+      }
+      #renewable .tag {
+        background: rgba(48, 79, 57, 0.1);
+        border-color: rgba(48, 79, 57, 0.22);
+        color: var(--green);
+      }
 
-    .renewable-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-    }
+      .renewable-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+      }
 
-    .renewable-text p {
-      color: rgba(28,52,35,0.78);
-      line-height: 1.85;
-      margin-bottom: 1.1rem;
-      font-size: 0.95rem;
-    }
+      .renewable-text p {
+        color: rgba(28, 52, 35, 0.78);
+        line-height: 1.85;
+        margin-bottom: 1.1rem;
+        font-size: 0.95rem;
+      }
 
-    /* Turbine SVG */
-    .turbine-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-    }
-    .turbine-svg { width: 100%; max-width: 280px; }
-    .turbine-blades {
-      transform-origin: 150px 195px;
-      animation: spin 5s linear infinite;
-    }
-    @keyframes spin {
-      from { transform: rotate(0deg); }
-      to   { transform: rotate(360deg); }
-    }
+      /* Turbine SVG */
+      .turbine-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .turbine-svg {
+        width: 100%;
+        max-width: 280px;
+      }
+      .turbine-blades {
+        transform-origin: 150px 195px;
+        animation: spin 5s linear infinite;
+      }
+      @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
 
-    /* ============================================================
+      /* ============================================================
        NATURE WISDOM  (dark)
     ============================================================ */
-    #nature {
-      background: linear-gradient(180deg, #0d1f14 0%, var(--deep) 100%);
-      position: relative;
-    }
+      #nature {
+        background: linear-gradient(180deg, #0d1f14 0%, var(--deep) 100%);
+        position: relative;
+      }
 
-    .nature-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 5rem;
-      align-items: center;
-    }
+      .nature-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+      }
 
-    .nature-text p {
-      color: rgba(250,236,211,0.75);
-      line-height: 1.85;
-      margin-bottom: 1.1rem;
-      font-size: 0.95rem;
-    }
+      .nature-text p {
+        color: rgba(250, 236, 211, 0.75);
+        line-height: 1.85;
+        margin-bottom: 1.1rem;
+        font-size: 0.95rem;
+      }
 
-    .blockquote {
-      border-left: 3px solid var(--accent);
-      padding: 0.8rem 0 0.8rem 1.6rem;
-      margin: 1.8rem 0;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.08rem;
-      font-style: italic;
-      color: var(--cream);
-      line-height: 1.65;
-    }
+      .blockquote {
+        border-left: 3px solid var(--accent);
+        padding: 0.8rem 0 0.8rem 1.6rem;
+        margin: 1.8rem 0;
+        font-family: "Playfair Display", serif;
+        font-size: 1.08rem;
+        font-style: italic;
+        color: var(--cream);
+        line-height: 1.65;
+      }
 
-    /* ============================================================
+      /* ============================================================
        TECHNOLOGY  (cream)
     ============================================================ */
-    #technology {
-      background: var(--cream);
-      color: var(--dark);
-    }
-    #technology .section-tag { color: var(--green); }
-    #technology .section-title { color: var(--dark); }
-    #technology .divider { background: linear-gradient(90deg, var(--green), transparent); }
+      #technology {
+        background: var(--cream);
+        color: var(--dark);
+      }
+      #technology .section-tag {
+        color: var(--green);
+      }
+      #technology .section-title {
+        color: var(--dark);
+      }
+      #technology .divider {
+        background: linear-gradient(90deg, var(--green), transparent);
+      }
 
-    .tech-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: start;
-    }
+      .tech-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: start;
+      }
 
-    .tech-text p {
-      color: rgba(28,52,35,0.78);
-      line-height: 1.85;
-      margin-bottom: 1.1rem;
-      font-size: 0.95rem;
-    }
-    .tech-text strong { color: var(--dark); }
+      .tech-text p {
+        color: rgba(28, 52, 35, 0.78);
+        line-height: 1.85;
+        margin-bottom: 1.1rem;
+        font-size: 0.95rem;
+      }
+      .tech-text strong {
+        color: var(--dark);
+      }
 
-    .patents-box {
-      background: var(--green);
-      color: var(--cream);
-      border-radius: 18px;
-      padding: 1.8rem;
-      margin-top: 1.8rem;
-    }
-    .patents-box h4 {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--light);
-      margin-bottom: 1rem;
-      font-family: 'Inter', sans-serif;
-      font-weight: 600;
-    }
-    .patent-row {
-      display: flex;
-      align-items: center;
-      gap: 0.9rem;
-      padding: 0.65rem 0;
-      border-bottom: 1px solid rgba(250,236,211,0.1);
-      font-size: 0.88rem;
-    }
-    .patent-row:last-child { border-bottom: none; }
-    .patent-row .flag { font-size: 1.3rem; }
-    .patent-row .pat-id { font-size: 0.75rem; opacity: 0.55; }
+      .patents-box {
+        background: var(--green);
+        color: var(--cream);
+        border-radius: 18px;
+        padding: 1.8rem;
+        margin-top: 1.8rem;
+      }
+      .patents-box h4 {
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--light);
+        margin-bottom: 1rem;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+      }
+      .patent-row {
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+        padding: 0.65rem 0;
+        border-bottom: 1px solid rgba(250, 236, 211, 0.1);
+        font-size: 0.88rem;
+      }
+      .patent-row:last-child {
+        border-bottom: none;
+      }
+      .patent-row .flag {
+        font-size: 1.3rem;
+      }
+      .patent-row .pat-id {
+        font-size: 0.75rem;
+        opacity: 0.55;
+      }
 
-    /* Morphing demo area */
-    .demo-panels { display: flex; flex-direction: column; gap: 1.4rem; }
+      /* Morphing demo area */
+      .demo-panels {
+        display: flex;
+        flex-direction: column;
+        gap: 1.4rem;
+      }
 
-    .demo-panel {
-      background: var(--green);
-      border-radius: 18px;
-      padding: 1.8rem;
-      color: var(--cream);
-    }
-    .demo-panel h4 {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--light);
-      margin-bottom: 1rem;
-      font-family: 'Inter', sans-serif;
-      font-weight: 600;
-    }
-    .demo-panel p { font-size: 0.87rem; color: rgba(250,236,211,0.72); line-height: 1.6; }
+      .demo-panel {
+        background: var(--green);
+        border-radius: 18px;
+        padding: 1.8rem;
+        color: var(--cream);
+      }
+      .demo-panel h4 {
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--light);
+        margin-bottom: 1rem;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+      }
+      .demo-panel p {
+        font-size: 0.87rem;
+        color: rgba(250, 236, 211, 0.72);
+        line-height: 1.6;
+      }
 
-    .morph-tags { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 1rem; }
-    .morph-tag {
-      background: rgba(107,158,115,0.18);
-      border: 1px solid rgba(107,158,115,0.3);
-      color: var(--light);
-      padding: 0.3rem 0.8rem;
-      border-radius: 50px;
-      font-size: 0.76rem;
-      font-weight: 500;
-    }
+      .morph-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+        margin-top: 1rem;
+      }
+      .morph-tag {
+        background: rgba(107, 158, 115, 0.18);
+        border: 1px solid rgba(107, 158, 115, 0.3);
+        color: var(--light);
+        padding: 0.3rem 0.8rem;
+        border-radius: 50px;
+        font-size: 0.76rem;
+        font-weight: 500;
+      }
 
-    /* ============================================================
+      /* ============================================================
        ABOUT  (dark)
     ============================================================ */
-    #about { background: var(--deep); }
+      #about {
+        background: var(--deep);
+      }
 
-    .about-header {
-      text-align: center;
-      max-width: 640px;
-      margin: 0 auto 4rem;
-    }
-    .about-header .divider { margin: 0 auto 1.5rem; }
-    .about-header p { color: rgba(250,236,211,0.7); font-size: 0.97rem; line-height: 1.8; }
+      .about-header {
+        text-align: center;
+        max-width: 640px;
+        margin: 0 auto 4rem;
+      }
+      .about-header .divider {
+        margin: 0 auto 1.5rem;
+      }
+      .about-header p {
+        color: rgba(250, 236, 211, 0.7);
+        font-size: 0.97rem;
+        line-height: 1.8;
+      }
 
-    .team-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 1.5rem;
-    }
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+        gap: 1.5rem;
+      }
 
-    .team-card {
-      background: rgba(48,79,57,0.3);
-      border: 1px solid rgba(107,158,115,0.12);
-      border-radius: 20px;
-      padding: 2.2rem 1.8rem;
-      text-align: center;
-      transition: transform 0.3s, border-color 0.3s;
-    }
-    .team-card:hover { transform: translateY(-6px); border-color: rgba(107,158,115,0.3); }
+      .team-card {
+        background: rgba(48, 79, 57, 0.3);
+        border: 1px solid rgba(107, 158, 115, 0.12);
+        border-radius: 20px;
+        padding: 2.2rem 1.8rem;
+        text-align: center;
+        transition:
+          transform 0.3s,
+          border-color 0.3s;
+      }
+      .team-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(107, 158, 115, 0.3);
+      }
 
-    .team-avatar {
-      width: 76px; height: 76px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--green), var(--accent));
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.8rem;
-      margin: 0 auto 1.1rem;
-    }
-    .team-name {
-      font-size: 1.15rem;
-      color: var(--cream);
-      margin-bottom: 0.3rem;
-    }
-    .team-role {
-      font-size: 0.75rem;
-      color: var(--light);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      font-family: 'Inter', sans-serif;
-      margin-bottom: 0.9rem;
-    }
-    .team-bio {
-      font-size: 0.86rem;
-      color: rgba(250,236,211,0.58);
-      line-height: 1.65;
-    }
+      .team-avatar {
+        width: 76px;
+        height: 76px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--green), var(--accent));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        margin: 0 auto 1.1rem;
+      }
+      .team-name {
+        font-size: 1.15rem;
+        color: var(--cream);
+        margin-bottom: 0.3rem;
+      }
+      .team-role {
+        font-size: 0.75rem;
+        color: var(--light);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        font-family: "Inter", sans-serif;
+        margin-bottom: 0.9rem;
+      }
+      .team-bio {
+        font-size: 0.86rem;
+        color: rgba(250, 236, 211, 0.58);
+        line-height: 1.65;
+      }
 
-    /* ============================================================
+      /* ============================================================
        CLIENTS  (cream)
     ============================================================ */
-    #clients {
-      background: var(--cream);
-      padding: 4.5rem 1.5rem;
-    }
+      #clients {
+        background: var(--cream);
+        padding: 4.5rem 1.5rem;
+      }
 
-    .clients-header {
-      text-align: center;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--green);
-      margin-bottom: 2.5rem;
-    }
+      .clients-header {
+        text-align: center;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--green);
+        margin-bottom: 2.5rem;
+      }
 
-    .clients-img-wrap {
-      max-width: 820px;
-      margin: 0 auto;
-      position: relative;
-    }
-    .clients-img-wrap::before,
-    .clients-img-wrap::after {
-      content: '';
-      position: absolute;
-      top: 0; bottom: 0;
-      width: 80px;
-      z-index: 2;
-      pointer-events: none;
-    }
-    .clients-img-wrap::before {
-      left: 0;
-      background: linear-gradient(90deg, var(--cream), transparent);
-    }
-    .clients-img-wrap::after {
-      right: 0;
-      background: linear-gradient(-90deg, var(--cream), transparent);
-    }
+      .clients-img-wrap {
+        max-width: 820px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .clients-img-wrap::before,
+      .clients-img-wrap::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 80px;
+        z-index: 2;
+        pointer-events: none;
+      }
+      .clients-img-wrap::before {
+        left: 0;
+        background: linear-gradient(90deg, var(--cream), transparent);
+      }
+      .clients-img-wrap::after {
+        right: 0;
+        background: linear-gradient(-90deg, var(--cream), transparent);
+      }
 
-    .clients-img-wrap img {
-      width: 100%;
-      height: auto;
-      display: block;
-      opacity: 0.72;
-      transition: opacity 0.3s;
-    }
-    .clients-img-wrap:hover img { opacity: 0.9; }
+      .clients-img-wrap img {
+        width: 100%;
+        height: auto;
+        display: block;
+        opacity: 0.72;
+        transition: opacity 0.3s;
+      }
+      .clients-img-wrap:hover img {
+        opacity: 0.9;
+      }
 
-    /* ============================================================
+      /* ============================================================
        CONTACT
     ============================================================ */
-    #contact {
-      background: linear-gradient(180deg, var(--deep) 0%, var(--dark) 100%);
-    }
+      #contact {
+        background: linear-gradient(180deg, var(--deep) 0%, var(--dark) 100%);
+      }
 
-    .contact-header {
-      text-align: center;
-      max-width: 560px;
-      margin: 0 auto 4.5rem;
-    }
-    .contact-header .divider { margin: 0 auto; }
+      .contact-header {
+        text-align: center;
+        max-width: 560px;
+        margin: 0 auto 4.5rem;
+      }
+      .contact-header .divider {
+        margin: 0 auto;
+      }
 
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.7fr;
-      gap: 4rem;
-      align-items: start;
-    }
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.7fr;
+        gap: 4rem;
+        align-items: start;
+      }
 
-    .contact-info p {
-      color: rgba(250,236,211,0.7);
-      font-size: 0.95rem;
-      line-height: 1.8;
-      margin-bottom: 2rem;
-    }
+      .contact-info p {
+        color: rgba(250, 236, 211, 0.7);
+        font-size: 0.95rem;
+        line-height: 1.8;
+        margin-bottom: 2rem;
+      }
 
-    .contact-item {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.2rem;
-    }
-    .contact-icon {
-      width: 44px; height: 44px;
-      background: rgba(107,158,115,0.12);
-      border: 1px solid rgba(107,158,115,0.22);
-      border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.05rem;
-      flex-shrink: 0;
-    }
-    .contact-item-label {
-      font-size: 0.72rem;
-      color: rgba(250,236,211,0.45);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 0.15rem;
-    }
-    .contact-item-value {
-      font-size: 0.95rem;
-      color: var(--cream);
-    }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.2rem;
+      }
+      .contact-icon {
+        width: 44px;
+        height: 44px;
+        background: rgba(107, 158, 115, 0.12);
+        border: 1px solid rgba(107, 158, 115, 0.22);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.05rem;
+        flex-shrink: 0;
+      }
+      .contact-item-label {
+        font-size: 0.72rem;
+        color: rgba(250, 236, 211, 0.45);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 0.15rem;
+      }
+      .contact-item-value {
+        font-size: 0.95rem;
+        color: var(--cream);
+      }
 
-    /* Form */
-    .contact-form {
-      background: rgba(48,79,57,0.25);
-      border: 1px solid rgba(107,158,115,0.12);
-      border-radius: 24px;
-      padding: 2.5rem;
-    }
+      /* Form */
+      .contact-form {
+        background: rgba(48, 79, 57, 0.25);
+        border: 1px solid rgba(107, 158, 115, 0.12);
+        border-radius: 24px;
+        padding: 2.5rem;
+      }
 
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.1rem;
-      margin-bottom: 1.1rem;
-    }
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.1rem;
+        margin-bottom: 1.1rem;
+      }
 
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-    .form-group.full { grid-column: 1 / -1; }
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+      .form-group.full {
+        grid-column: 1 / -1;
+      }
 
-    label {
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: rgba(250,236,211,0.6);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
+      label {
+        font-size: 0.74rem;
+        font-weight: 600;
+        color: rgba(250, 236, 211, 0.6);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
 
-    input, select, textarea {
-      background: rgba(13,31,20,0.55);
-      border: 1px solid rgba(107,158,115,0.18);
-      border-radius: 10px;
-      padding: 0.8rem 1rem;
-      color: var(--cream);
-      font-size: 0.93rem;
-      font-family: inherit;
-      outline: none;
-      transition: border-color 0.22s, background 0.22s;
-      -webkit-appearance: none;
-    }
-    input::placeholder, textarea::placeholder { color: rgba(250,236,211,0.25); }
-    input:focus, select:focus, textarea:focus {
-      border-color: rgba(107,158,115,0.45);
-      background: rgba(13,31,20,0.75);
-    }
-    select option { background: var(--dark); }
-    textarea { resize: vertical; min-height: 130px; }
+      input,
+      select,
+      textarea {
+        background: rgba(13, 31, 20, 0.55);
+        border: 1px solid rgba(107, 158, 115, 0.18);
+        border-radius: 10px;
+        padding: 0.8rem 1rem;
+        color: var(--cream);
+        font-size: 0.93rem;
+        font-family: inherit;
+        outline: none;
+        transition:
+          border-color 0.22s,
+          background 0.22s;
+        -webkit-appearance: none;
+      }
+      input::placeholder,
+      textarea::placeholder {
+        color: rgba(250, 236, 211, 0.25);
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        border-color: rgba(107, 158, 115, 0.45);
+        background: rgba(13, 31, 20, 0.75);
+      }
+      select option {
+        background: var(--dark);
+      }
+      textarea {
+        resize: vertical;
+        min-height: 130px;
+      }
 
-    .btn-submit {
-      width: 100%;
-      margin-top: 1.1rem;
-      background: var(--cream);
-      color: var(--dark);
-      border: none;
-      padding: 1rem;
-      border-radius: 50px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-      font-family: inherit;
-      transition: transform 0.22s, box-shadow 0.22s;
-    }
-    .btn-submit:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 32px rgba(250,236,211,0.18);
-    }
+      .btn-submit {
+        width: 100%;
+        margin-top: 1.1rem;
+        background: var(--cream);
+        color: var(--dark);
+        border: none;
+        padding: 1rem;
+        border-radius: 50px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: inherit;
+        transition:
+          transform 0.22s,
+          box-shadow 0.22s;
+      }
+      .btn-submit:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 32px rgba(250, 236, 211, 0.18);
+      }
 
-    /* ============================================================
+      /* ============================================================
        FOOTER
     ============================================================ */
-    footer {
-      background: #080f0a;
-      padding: 3.5rem 1.5rem 2rem;
-      text-align: center;
-    }
+      footer {
+        background: #080f0a;
+        padding: 3.5rem 1.5rem 2rem;
+        text-align: center;
+      }
 
-    .footer-logo {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 0.4rem;
-    }
-    .footer-logo img {
-      height: 52px;
-      width: auto;
-      display: block;
-    }
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.4rem;
+      }
+      .footer-logo img {
+        height: 52px;
+        width: auto;
+        display: block;
+      }
 
-    .footer-tag {
-      font-size: 0.8rem;
-      color: rgba(250,236,211,0.35);
-      margin-bottom: 2rem;
-      letter-spacing: 0.06em;
-    }
+      .footer-tag {
+        font-size: 0.8rem;
+        color: rgba(250, 236, 211, 0.35);
+        margin-bottom: 2rem;
+        letter-spacing: 0.06em;
+      }
 
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 1.8rem;
-      margin-bottom: 2.5rem;
-    }
-    .footer-links a {
-      color: rgba(250,236,211,0.45);
-      text-decoration: none;
-      font-size: 0.84rem;
-      transition: color 0.2s;
-    }
-    .footer-links a:hover { color: var(--cream); }
+      .footer-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1.8rem;
+        margin-bottom: 2.5rem;
+      }
+      .footer-links a {
+        color: rgba(250, 236, 211, 0.45);
+        text-decoration: none;
+        font-size: 0.84rem;
+        transition: color 0.2s;
+      }
+      .footer-links a:hover {
+        color: var(--cream);
+      }
 
-    .footer-divider {
-      border: none;
-      border-top: 1px solid rgba(250,236,211,0.07);
-      margin-bottom: 1.5rem;
-    }
+      .footer-divider {
+        border: none;
+        border-top: 1px solid rgba(250, 236, 211, 0.07);
+        margin-bottom: 1.5rem;
+      }
 
-    .footer-copy {
-      font-size: 0.76rem;
-      color: rgba(250,236,211,0.25);
-      line-height: 1.7;
-    }
+      .footer-copy {
+        font-size: 0.76rem;
+        color: rgba(250, 236, 211, 0.25);
+        line-height: 1.7;
+      }
 
-    /* ============================================================
+      /* ============================================================
        ANIMATIONS / SCROLL REVEAL
     ============================================================ */
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.75s ease, transform 0.75s ease;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.75s ease,
+          transform 0.75s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
 
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
-    .reveal-delay-5 { transition-delay: 0.5s; }
+      .reveal-delay-1 {
+        transition-delay: 0.1s;
+      }
+      .reveal-delay-2 {
+        transition-delay: 0.2s;
+      }
+      .reveal-delay-3 {
+        transition-delay: 0.3s;
+      }
+      .reveal-delay-4 {
+        transition-delay: 0.4s;
+      }
+      .reveal-delay-5 {
+        transition-delay: 0.5s;
+      }
 
-    /* Float animation for SVG elements */
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50%       { transform: translateY(-10px); }
-    }
+      /* Float animation for SVG elements */
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
 
-    /* Fish swim cycle */
-    @keyframes fishSwim {
-      0%, 100% { transform: translate(0, 0); }
-      25%       { transform: translate(15px, -8px); }
-      50%       { transform: translate(8px, 4px); }
-      75%       { transform: translate(-8px, -4px); }
-    }
+      /* Fish swim cycle */
+      @keyframes fishSwim {
+        0%,
+        100% {
+          transform: translate(0, 0);
+        }
+        25% {
+          transform: translate(15px, -8px);
+        }
+        50% {
+          transform: translate(8px, 4px);
+        }
+        75% {
+          transform: translate(-8px, -4px);
+        }
+      }
 
-    /* ============================================================
+      /* ============================================================
        RESPONSIVE
     ============================================================ */
-    @media (max-width: 960px) {
-      .maritime-grid,
-      .renewable-grid,
-      .nature-grid,
-      .tech-grid,
-      .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      @media (max-width: 960px) {
+        .maritime-grid,
+        .renewable-grid,
+        .nature-grid,
+        .tech-grid,
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+        }
 
-      .stats-grid { grid-template-columns: 1fr 1fr; }
+        .stats-grid {
+          grid-template-columns: 1fr 1fr;
+        }
 
-      .nav-links { display: none; }
-      .hamburger { display: flex; }
-    }
+        .nav-links {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+      }
 
-    @media (max-width: 600px) {
-      section { padding: 4rem 1.1rem; }
-      .form-row { grid-template-columns: 1fr; }
-      .hero-btns { flex-direction: column; align-items: center; }
-      .benefits-grid { grid-template-columns: 1fr 1fr; }
-      .stats-grid { grid-template-columns: 1fr 1fr; }
-    }
+      @media (max-width: 600px) {
+        section {
+          padding: 4rem 1.1rem;
+        }
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+        .hero-btns {
+          flex-direction: column;
+          align-items: center;
+        }
+        .benefits-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .stats-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
 
-    @media (max-width: 400px) {
-      .benefits-grid, .stats-grid { grid-template-columns: 1fr; }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- ============================================================
+      @media (max-width: 400px) {
+        .benefits-grid,
+        .stats-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ============================================================
        NAVIGATION
   ============================================================ -->
-  <nav id="navbar" aria-label="Main navigation">
-    <a href="#hero" class="nav-logo">
-      <img src="logo.svg" alt="Ex Creatio">
-    </a>
+    <nav id="navbar" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo">
+        <img src="logo.svg" alt="Ex Creatio" />
+      </a>
 
-    <ul class="nav-links" role="list">
-      <li><a href="#maritime">Maritime</a></li>
-      <li><a href="#air">Air Transport</a></li>
-      <li><a href="#renewable">Renewables</a></li>
-      <li><a href="#nature">Vision</a></li>
-      <li><a href="#technology">Technology</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact" class="nav-cta">Contact</a></li>
-    </ul>
+      <ul class="nav-links" role="list">
+        <li><a href="#maritime">Maritime</a></li>
+        <li><a href="#air">Air Transport</a></li>
+        <li><a href="#renewable">Renewables</a></li>
+        <li><a href="#nature">Vision</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
 
-    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
 
-  <!-- Mobile overlay menu -->
-  <nav class="nav-overlay" id="navOverlay" aria-label="Mobile navigation">
-    <a href="#maritime" class="overlay-link">Maritime</a>
-    <a href="#air" class="overlay-link">Air Transport</a>
-    <a href="#renewable" class="overlay-link">Renewables</a>
-    <a href="#nature" class="overlay-link">Our Vision</a>
-    <a href="#technology" class="overlay-link">Technology</a>
-    <a href="#about" class="overlay-link">About</a>
-    <a href="#contact" class="overlay-link">Contact</a>
-  </nav>
+    <!-- Mobile overlay menu -->
+    <nav class="nav-overlay" id="navOverlay" aria-label="Mobile navigation">
+      <a href="#maritime" class="overlay-link">Maritime</a>
+      <a href="#air" class="overlay-link">Air Transport</a>
+      <a href="#renewable" class="overlay-link">Renewables</a>
+      <a href="#nature" class="overlay-link">Our Vision</a>
+      <a href="#technology" class="overlay-link">Technology</a>
+      <a href="#about" class="overlay-link">About</a>
+      <a href="#contact" class="overlay-link">Contact</a>
+    </nav>
 
-  <!-- ============================================================
+    <!-- ============================================================
        HERO
   ============================================================ -->
-  <section id="hero" aria-label="Hero">
-    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <section id="hero" aria-label="Hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
 
-    <div class="hero-content">
-      <div class="hero-badge">Bio-Inspired Innovation</div>
-      <h1 class="hero-title">Nature's Wisdom,<br><em>Tomorrow's</em> Solutions</h1>
-      <p class="hero-sub">
-        Passive Morphing technology — inspired by nature, patented worldwide — revolutionizing maritime transport, air travel, and renewable energy through the power of biomimicry.
-      </p>
-      <div class="hero-btns">
-        <a href="#maritime" class="btn-primary">Explore Our Technology</a>
-        <a href="#contact" class="btn-outline">Get in Touch</a>
+      <div class="hero-content">
+        <div class="hero-badge">Bio-Inspired Innovation</div>
+        <h1 class="hero-title">
+          Nature's Wisdom,<br /><em>Tomorrow's</em> Solutions
+        </h1>
+        <p class="hero-sub">
+          Passive Morphing technology — inspired by nature, patented worldwide —
+          revolutionizing maritime transport, air travel, and renewable energy
+          through the power of biomimicry.
+        </p>
+        <div class="hero-btns">
+          <a href="#maritime" class="btn-primary">Explore Our Technology</a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
+        </div>
       </div>
-    </div>
 
-    <div class="scroll-hint" aria-hidden="true">
-      <div class="scroll-mouse"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
+      <div class="scroll-hint" aria-hidden="true">
+        <div class="scroll-mouse"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
 
-  <!-- ============================================================
+    <!-- ============================================================
        MARITIME DECARBONIZATION
   ============================================================ -->
-  <section id="maritime" aria-labelledby="maritime-heading">
-    <div class="container">
-      <div class="maritime-grid">
+    <section id="maritime" aria-labelledby="maritime-heading">
+      <div class="container">
+        <div class="maritime-grid">
+          <div class="maritime-text reveal">
+            <span class="section-tag">Maritime Industry</span>
+            <h2 class="section-title" id="maritime-heading">
+              Join the Maritime Decarbonization Revolution
+            </h2>
+            <div class="divider"></div>
+            <p>
+              The International Maritime Organization (IMO) has set ambitious
+              goals: a 40% reduction in carbon emissions by 2030 and achieving
+              net-zero by 2050. The maritime industry, recently integrated into
+              the EU Emissions Trading System, faces a major challenge:
+              decarbonization.
+            </p>
+            <p>
+              Ex Creatio is at the forefront of this transformation with its
+              innovative Deeptech solution for maritime and air transport
+              (freight and passengers). Our bio-inspired technology, patented in
+              France, United States and China, stands out for its ease of use,
+              reduced vessel downtime, and competitive costs.
+            </p>
+            <p>
+              With our solution, you can cut fuel consumption and CO₂ emissions
+              of a vessel by up to 10%. Implementing this technology can be done
+              easily, for instance, by replacing the rudder or the stabilizers
+              during a routine inspection.
+            </p>
+            <div class="tags">
+              <span class="tag">Freight</span>
+              <span class="tag">Passengers</span>
+              <span class="tag">Rudders</span>
+              <span class="tag">Stabilizers</span>
+              <span class="tag">Low Downtime</span>
+            </div>
+          </div>
 
-        <div class="maritime-text reveal">
-          <span class="section-tag">Maritime Industry</span>
-          <h2 class="section-title" id="maritime-heading">Join the Maritime Decarbonization Revolution</h2>
-          <div class="divider"></div>
-          <p>The International Maritime Organization (IMO) has set ambitious goals: a 40% reduction in carbon emissions by 2030 and achieving net-zero by 2050. The maritime industry, recently integrated into the EU Emissions Trading System, faces a major challenge: decarbonization.</p>
-          <p>Ex Creatio is at the forefront of this transformation with its innovative Deeptech solution for maritime and air transport (freight and passengers). Our bio-inspired technology, patented in France, United States and China, stands out for its ease of use, reduced vessel downtime, and competitive costs.</p>
-          <p>With our solution, you can cut fuel consumption and CO₂ emissions of a vessel by up to 10%. Implementing this technology can be done easily, for instance, by replacing the rudder or the stabilizers during a routine inspection.</p>
-          <div class="tags">
-            <span class="tag">Freight</span>
-            <span class="tag">Passengers</span>
-            <span class="tag">Rudders</span>
-            <span class="tag">Stabilizers</span>
-            <span class="tag">Low Downtime</span>
+          <div class="stats-grid" aria-label="Key statistics">
+            <div class="stat-card reveal reveal-delay-1">
+              <div class="stat-number"><em data-count="10">10</em>%</div>
+              <div class="stat-label">
+                Reduction in fuel consumption &amp; CO₂ emissions per vessel
+              </div>
+            </div>
+            <div class="stat-card reveal reveal-delay-2">
+              <div class="stat-number">€<em data-count="900">900</em>K</div>
+              <div class="stat-label">
+                Potential financial gain per ship per trip (China–Europe)
+              </div>
+            </div>
+            <div class="stat-card reveal reveal-delay-3">
+              <div class="stat-number"><em data-count="3000">3,000</em></div>
+              <div class="stat-label">
+                Tons of CO₂ reduced per ship per trip
+              </div>
+            </div>
+            <div class="stat-card reveal reveal-delay-4">
+              <div class="stat-number"><em data-count="40">40</em>%</div>
+              <div class="stat-label">IMO carbon reduction target by 2030</div>
+            </div>
           </div>
         </div>
-
-        <div class="stats-grid" aria-label="Key statistics">
-          <div class="stat-card reveal reveal-delay-1">
-            <div class="stat-number"><em data-count="10">10</em>%</div>
-            <div class="stat-label">Reduction in fuel consumption &amp; CO₂ emissions per vessel</div>
-          </div>
-          <div class="stat-card reveal reveal-delay-2">
-            <div class="stat-number">€<em data-count="900">900</em>K</div>
-            <div class="stat-label">Potential financial gain per ship per trip (China–Europe)</div>
-          </div>
-          <div class="stat-card reveal reveal-delay-3">
-            <div class="stat-number"><em data-count="3000">3,000</em></div>
-            <div class="stat-label">Tons of CO₂ reduced per ship per trip</div>
-          </div>
-          <div class="stat-card reveal reveal-delay-4">
-            <div class="stat-number"><em data-count="40">40</em>%</div>
-            <div class="stat-label">IMO carbon reduction target by 2030</div>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============================================================
+    <!-- ============================================================
        AIR TRANSPORT
   ============================================================ -->
-  <section id="air" aria-labelledby="air-heading">
-    <div class="container">
+    <section id="air" aria-labelledby="air-heading">
+      <div class="container">
+        <div class="section-center reveal">
+          <span class="section-tag">Aerospace</span>
+          <h2 class="section-title" id="air-heading">
+            Next Step: Decarbonizing Air Transport
+          </h2>
+          <div class="divider"></div>
+          <p>
+            Ex Creatio's Passive Morphing technology is being developed for the
+            aerospace industry — delivering measurable gains in lift, fuel
+            efficiency, and acoustic performance.
+          </p>
+        </div>
 
-      <div class="section-center reveal">
-        <span class="section-tag">Aerospace</span>
-        <h2 class="section-title" id="air-heading">Next Step: Decarbonizing Air Transport</h2>
-        <div class="divider"></div>
-        <p>Ex Creatio's Passive Morphing technology is being developed for the aerospace industry — delivering measurable gains in lift, fuel efficiency, and acoustic performance.</p>
+        <div class="benefits-grid">
+          <div class="benefit-card reveal reveal-delay-1">
+            <span class="benefit-icon" aria-hidden="true">✈️</span>
+            <div class="benefit-value"><em>53</em>%</div>
+            <div class="benefit-label">Increase in lift performance</div>
+          </div>
+          <div class="benefit-card reveal reveal-delay-2">
+            <span class="benefit-icon" aria-hidden="true">⛽</span>
+            <div class="benefit-value"><em>3–5</em>%</div>
+            <div class="benefit-label">
+              Reduction in fuel consumption for aircraft
+            </div>
+          </div>
+          <div class="benefit-card reveal reveal-delay-3">
+            <span class="benefit-icon" aria-hidden="true">📐</span>
+            <div class="benefit-value"><em>10</em>%</div>
+            <div class="benefit-label">
+              Enhancement of the Lift-to-Drag (L/D) ratio
+            </div>
+          </div>
+          <div class="benefit-card reveal reveal-delay-4">
+            <span class="benefit-icon" aria-hidden="true">🔇</span>
+            <div class="benefit-value">↓</div>
+            <div class="benefit-label">
+              Significant noise reduction during operations
+            </div>
+          </div>
+          <div class="benefit-card reveal reveal-delay-5">
+            <span class="benefit-icon" aria-hidden="true">🛡️</span>
+            <div class="benefit-value">↗</div>
+            <div class="benefit-label">
+              Postponing stall occurrence for enhanced safety
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="benefits-grid">
-        <div class="benefit-card reveal reveal-delay-1">
-          <span class="benefit-icon" aria-hidden="true">✈️</span>
-          <div class="benefit-value"><em>53</em>%</div>
-          <div class="benefit-label">Increase in lift performance</div>
-        </div>
-        <div class="benefit-card reveal reveal-delay-2">
-          <span class="benefit-icon" aria-hidden="true">⛽</span>
-          <div class="benefit-value"><em>3–5</em>%</div>
-          <div class="benefit-label">Reduction in fuel consumption for aircraft</div>
-        </div>
-        <div class="benefit-card reveal reveal-delay-3">
-          <span class="benefit-icon" aria-hidden="true">📐</span>
-          <div class="benefit-value"><em>10</em>%</div>
-          <div class="benefit-label">Enhancement of the Lift-to-Drag (L/D) ratio</div>
-        </div>
-        <div class="benefit-card reveal reveal-delay-4">
-          <span class="benefit-icon" aria-hidden="true">🔇</span>
-          <div class="benefit-value">↓</div>
-          <div class="benefit-label">Significant noise reduction during operations</div>
-        </div>
-        <div class="benefit-card reveal reveal-delay-5">
-          <span class="benefit-icon" aria-hidden="true">🛡️</span>
-          <div class="benefit-value">↗</div>
-          <div class="benefit-label">Postponing stall occurrence for enhanced safety</div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================================
+    <!-- ============================================================
        RENEWABLE ENERGY
   ============================================================ -->
-  <section id="renewable" aria-labelledby="renewable-heading">
-    <div class="container">
-      <div class="renewable-grid">
+    <section id="renewable" aria-labelledby="renewable-heading">
+      <div class="container">
+        <div class="renewable-grid">
+          <!-- Wind turbine illustration -->
+          <div class="turbine-wrap reveal" aria-hidden="true">
+            <svg
+              class="turbine-svg"
+              viewBox="0 0 300 420"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Animated wind turbine illustration"
+            >
+              <!-- Landscape horizon -->
+              <path
+                d="M0,350 Q150,330 300,350 L300,420 L0,420 Z"
+                fill="rgba(48,79,57,0.12)"
+              />
+              <path
+                d="M0,370 Q150,355 300,370 L300,420 L0,420 Z"
+                fill="rgba(48,79,57,0.08)"
+              />
 
-        <!-- Wind turbine illustration -->
-        <div class="turbine-wrap reveal" aria-hidden="true">
-          <svg class="turbine-svg" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated wind turbine illustration">
-            <!-- Landscape horizon -->
-            <path d="M0,350 Q150,330 300,350 L300,420 L0,420 Z" fill="rgba(48,79,57,0.12)"/>
-            <path d="M0,370 Q150,355 300,370 L300,420 L0,420 Z" fill="rgba(48,79,57,0.08)"/>
+              <!-- Tower -->
+              <path
+                d="M143,345 L148,200 L152,200 L157,345 Z"
+                fill="#304f39"
+                opacity="0.9"
+              />
+              <!-- Base -->
+              <ellipse
+                cx="150"
+                cy="350"
+                rx="28"
+                ry="7"
+                fill="#304f39"
+                opacity="0.6"
+              />
 
-            <!-- Tower -->
-            <path d="M143,345 L148,200 L152,200 L157,345 Z" fill="#304f39" opacity="0.9"/>
-            <!-- Base -->
-            <ellipse cx="150" cy="350" rx="28" ry="7" fill="#304f39" opacity="0.6"/>
+              <!-- Rotating blades -->
+              <g class="turbine-blades">
+                <!-- Blade 1 - up -->
+                <path
+                  d="M150,198 C148,168 145,135 148,103 C149,97 152,97 152,103 C152,135 152,168 150,198 Z"
+                  fill="#304f39"
+                />
+                <!-- Blade 2 - lower-right -->
+                <path
+                  d="M150,198 C174,211 198,220 225,215 C230,213 230,210 225,208 C198,210 174,202 150,198 Z"
+                  fill="#1c3423"
+                />
+                <!-- Blade 3 - lower-left -->
+                <path
+                  d="M150,198 C126,211 102,220 75,215 C70,213 70,210 75,208 C102,210 126,202 150,198 Z"
+                  fill="#304f39"
+                  opacity="0.85"
+                />
+                <!-- Hub -->
+                <circle cx="150" cy="198" r="9" fill="#1c3423" />
+                <circle cx="150" cy="198" r="4.5" fill="#304f39" />
+              </g>
 
-            <!-- Rotating blades -->
-            <g class="turbine-blades">
-              <!-- Blade 1 - up -->
-              <path d="M150,198 C148,168 145,135 148,103 C149,97 152,97 152,103 C152,135 152,168 150,198 Z"
-                    fill="#304f39"/>
-              <!-- Blade 2 - lower-right -->
-              <path d="M150,198 C174,211 198,220 225,215 C230,213 230,210 225,208 C198,210 174,202 150,198 Z"
-                    fill="#1c3423"/>
-              <!-- Blade 3 - lower-left -->
-              <path d="M150,198 C126,211 102,220 75,215 C70,213 70,210 75,208 C102,210 126,202 150,198 Z"
-                    fill="#304f39" opacity="0.85"/>
-              <!-- Hub -->
-              <circle cx="150" cy="198" r="9" fill="#1c3423"/>
-              <circle cx="150" cy="198" r="4.5" fill="#304f39"/>
-            </g>
+              <!-- Birds / detail -->
+              <path
+                d="M40,80 Q45,75 50,80 Q55,75 60,80"
+                stroke="rgba(48,79,57,0.3)"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <path
+                d="M220,60 Q224,56 228,60 Q232,56 236,60"
+                stroke="rgba(48,79,57,0.25)"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </div>
 
-            <!-- Birds / detail -->
-            <path d="M40,80 Q45,75 50,80 Q55,75 60,80" stroke="rgba(48,79,57,0.3)" stroke-width="1.5" fill="none"/>
-            <path d="M220,60 Q224,56 228,60 Q232,56 236,60" stroke="rgba(48,79,57,0.25)" stroke-width="1.5" fill="none"/>
-          </svg>
-        </div>
-
-        <div class="renewable-text reveal">
-          <span class="section-tag">Renewable Energy</span>
-          <h2 class="section-title" id="renewable-heading">Next Step: Improving Renewable Energy Production</h2>
-          <div class="divider"></div>
-          <p>Ex Creatio's innovative Passive Morphing technology offers a promising solution for enhancing the efficiency of wind turbines and tidal turbines in the renewable energy sector.</p>
-          <p>By integrating this technology, these systems can achieve higher levels of performance and productivity, thereby advancing the production of clean energy and contributing to a sustainable energy future.</p>
-          <div class="tags">
-            <span class="tag">Wind Turbines</span>
-            <span class="tag">Tidal Turbines</span>
-            <span class="tag">Clean Energy</span>
-            <span class="tag">Higher Efficiency</span>
+          <div class="renewable-text reveal">
+            <span class="section-tag">Renewable Energy</span>
+            <h2 class="section-title" id="renewable-heading">
+              Next Step: Improving Renewable Energy Production
+            </h2>
+            <div class="divider"></div>
+            <p>
+              Ex Creatio's innovative Passive Morphing technology offers a
+              promising solution for enhancing the efficiency of wind turbines
+              and tidal turbines in the renewable energy sector.
+            </p>
+            <p>
+              By integrating this technology, these systems can achieve higher
+              levels of performance and productivity, thereby advancing the
+              production of clean energy and contributing to a sustainable
+              energy future.
+            </p>
+            <div class="tags">
+              <span class="tag">Wind Turbines</span>
+              <span class="tag">Tidal Turbines</span>
+              <span class="tag">Clean Energy</span>
+              <span class="tag">Higher Efficiency</span>
+            </div>
           </div>
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============================================================
+    <!-- ============================================================
        NATURE'S WISDOM
   ============================================================ -->
-  <section id="nature" aria-labelledby="nature-heading">
-    <div class="container">
-      <div class="nature-grid">
+    <section id="nature" aria-labelledby="nature-heading">
+      <div class="container">
+        <div class="nature-grid">
+          <!-- Fish SVG Illustration -->
+          <div class="reveal" aria-hidden="true">
+            <svg
+              viewBox="0 0 400 360"
+              xmlns="http://www.w3.org/2000/svg"
+              style="
+                width: 100%;
+                max-width: 420px;
+                display: block;
+                margin: 0 auto;
+              "
+            >
+              <!-- Background circles (sonar / ripple) -->
+              <circle
+                cx="200"
+                cy="180"
+                r="155"
+                fill="none"
+                stroke="rgba(48,79,57,0.15)"
+                stroke-width="1"
+              />
+              <circle
+                cx="200"
+                cy="180"
+                r="110"
+                fill="none"
+                stroke="rgba(48,79,57,0.12)"
+                stroke-width="1"
+              />
+              <circle
+                cx="200"
+                cy="180"
+                r="65"
+                fill="none"
+                stroke="rgba(48,79,57,0.10)"
+                stroke-width="1"
+              />
 
-        <!-- Fish SVG Illustration -->
-        <div class="reveal" aria-hidden="true">
-          <svg viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; max-width:420px; display:block; margin:0 auto;">
+              <!-- Main fish -->
+              <g
+                style="
+                  animation: fishSwim 6s ease-in-out infinite;
+                  transform-origin: 200px 180px;
+                "
+              >
+                <!-- Body -->
+                <ellipse cx="200" cy="180" rx="78" ry="28" fill="#304f39" />
+                <!-- Tail -->
+                <path d="M122,180 L92,155 L82,180 L92,205 Z" fill="#1c3423" />
+                <!-- Dorsal fin -->
+                <path
+                  d="M178,153 Q200,135 222,153"
+                  stroke="#6b9e73"
+                  stroke-width="2"
+                  fill="rgba(107,158,115,0.25)"
+                />
+                <!-- Fin rays -->
+                <line
+                  x1="188"
+                  y1="153"
+                  x2="184"
+                  y2="138"
+                  stroke="rgba(107,158,115,0.4)"
+                  stroke-width="1.5"
+                />
+                <line
+                  x1="200"
+                  y1="151"
+                  x2="200"
+                  y2="135"
+                  stroke="rgba(107,158,115,0.4)"
+                  stroke-width="1.5"
+                />
+                <line
+                  x1="212"
+                  y1="153"
+                  x2="216"
+                  y2="138"
+                  stroke="rgba(107,158,115,0.4)"
+                  stroke-width="1.5"
+                />
+                <!-- Scales -->
+                <path
+                  d="M215,165 Q225,160 235,165"
+                  stroke="rgba(107,158,115,0.28)"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <path
+                  d="M195,160 Q205,155 215,160"
+                  stroke="rgba(107,158,115,0.28)"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <path
+                  d="M215,178 Q225,173 235,178"
+                  stroke="rgba(107,158,115,0.22)"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <!-- Pectoral fin -->
+                <path
+                  d="M200,180 Q195,198 185,202 Q195,190 200,180"
+                  fill="rgba(48,79,57,0.6)"
+                />
+                <!-- Eye -->
+                <circle
+                  cx="258"
+                  cy="172"
+                  r="5.5"
+                  fill="rgba(250,236,211,0.9)"
+                />
+                <circle cx="259" cy="172" r="2.8" fill="#0d1f14" />
+                <circle cx="260" cy="171" r="1" fill="rgba(255,255,255,0.6)" />
+              </g>
 
-            <!-- Background circles (sonar / ripple) -->
-            <circle cx="200" cy="180" r="155" fill="none" stroke="rgba(48,79,57,0.15)" stroke-width="1"/>
-            <circle cx="200" cy="180" r="110" fill="none" stroke="rgba(48,79,57,0.12)" stroke-width="1"/>
-            <circle cx="200" cy="180" r="65"  fill="none" stroke="rgba(48,79,57,0.10)" stroke-width="1"/>
+              <!-- Small fish 1 -->
+              <g
+                style="
+                  animation: fishSwim 4s ease-in-out 0.8s infinite;
+                  transform-origin: 120px 95px;
+                "
+              >
+                <ellipse
+                  cx="120"
+                  cy="95"
+                  rx="28"
+                  ry="10"
+                  fill="rgba(48,79,57,0.65)"
+                  transform="rotate(-18,120,95)"
+                />
+                <path
+                  d="M95,88 L80,77 L77,88 L80,99 Z"
+                  fill="rgba(28,52,35,0.65)"
+                  transform="rotate(-18,95,88)"
+                />
+                <circle cx="144" cy="91" r="2.5" fill="rgba(250,236,211,0.7)" />
+              </g>
 
-            <!-- Main fish -->
-            <g style="animation: fishSwim 6s ease-in-out infinite; transform-origin: 200px 180px;">
-              <!-- Body -->
-              <ellipse cx="200" cy="180" rx="78" ry="28" fill="#304f39"/>
-              <!-- Tail -->
-              <path d="M122,180 L92,155 L82,180 L92,205 Z" fill="#1c3423"/>
-              <!-- Dorsal fin -->
-              <path d="M178,153 Q200,135 222,153" stroke="#6b9e73" stroke-width="2" fill="rgba(107,158,115,0.25)"/>
-              <!-- Fin rays -->
-              <line x1="188" y1="153" x2="184" y2="138" stroke="rgba(107,158,115,0.4)" stroke-width="1.5"/>
-              <line x1="200" y1="151" x2="200" y2="135" stroke="rgba(107,158,115,0.4)" stroke-width="1.5"/>
-              <line x1="212" y1="153" x2="216" y2="138" stroke="rgba(107,158,115,0.4)" stroke-width="1.5"/>
-              <!-- Scales -->
-              <path d="M215,165 Q225,160 235,165" stroke="rgba(107,158,115,0.28)" stroke-width="1" fill="none"/>
-              <path d="M195,160 Q205,155 215,160" stroke="rgba(107,158,115,0.28)" stroke-width="1" fill="none"/>
-              <path d="M215,178 Q225,173 235,178" stroke="rgba(107,158,115,0.22)" stroke-width="1" fill="none"/>
-              <!-- Pectoral fin -->
-              <path d="M200,180 Q195,198 185,202 Q195,190 200,180" fill="rgba(48,79,57,0.6)"/>
-              <!-- Eye -->
-              <circle cx="258" cy="172" r="5.5" fill="rgba(250,236,211,0.9)"/>
-              <circle cx="259" cy="172" r="2.8" fill="#0d1f14"/>
-              <circle cx="260" cy="171" r="1" fill="rgba(255,255,255,0.6)"/>
-            </g>
+              <!-- Small fish 2 -->
+              <g
+                style="
+                  animation: fishSwim 5s ease-in-out 1.5s infinite reverse;
+                  transform-origin: 295px 250px;
+                "
+              >
+                <ellipse
+                  cx="295"
+                  cy="250"
+                  rx="22"
+                  ry="8"
+                  fill="rgba(48,79,57,0.55)"
+                  transform="rotate(12,295,250)"
+                />
+                <path
+                  d="M275,246 L262,237 L260,246 L262,255 Z"
+                  fill="rgba(28,52,35,0.55)"
+                  transform="rotate(12,275,246)"
+                />
+                <circle cx="315" cy="247" r="2" fill="rgba(250,236,211,0.65)" />
+              </g>
 
-            <!-- Small fish 1 -->
-            <g style="animation: fishSwim 4s ease-in-out 0.8s infinite; transform-origin: 120px 95px;">
-              <ellipse cx="120" cy="95" rx="28" ry="10" fill="rgba(48,79,57,0.65)" transform="rotate(-18,120,95)"/>
-              <path d="M95,88 L80,77 L77,88 L80,99 Z" fill="rgba(28,52,35,0.65)" transform="rotate(-18,95,88)"/>
-              <circle cx="144" cy="91" r="2.5" fill="rgba(250,236,211,0.7)"/>
-            </g>
+              <!-- Small fish 3 -->
+              <g
+                style="
+                  animation: fishSwim 3.8s ease-in-out 0.3s infinite;
+                  transform-origin: 310px 115px;
+                "
+              >
+                <ellipse
+                  cx="310"
+                  cy="115"
+                  rx="18"
+                  ry="6.5"
+                  fill="rgba(107,158,115,0.35)"
+                  transform="rotate(-8,310,115)"
+                />
+                <path
+                  d="M294,111 L283,104 L281,111 L283,118 Z"
+                  fill="rgba(48,79,57,0.35)"
+                  transform="rotate(-8,294,111)"
+                />
+                <circle
+                  cx="326"
+                  cy="112"
+                  r="1.8"
+                  fill="rgba(250,236,211,0.5)"
+                />
+              </g>
 
-            <!-- Small fish 2 -->
-            <g style="animation: fishSwim 5s ease-in-out 1.5s infinite reverse; transform-origin: 295px 250px;">
-              <ellipse cx="295" cy="250" rx="22" ry="8" fill="rgba(48,79,57,0.55)" transform="rotate(12,295,250)"/>
-              <path d="M275,246 L262,237 L260,246 L262,255 Z" fill="rgba(28,52,35,0.55)" transform="rotate(12,275,246)"/>
-              <circle cx="315" cy="247" r="2" fill="rgba(250,236,211,0.65)"/>
-            </g>
+              <!-- Bubbles -->
+              <circle
+                cx="248"
+                cy="145"
+                r="4"
+                fill="none"
+                stroke="rgba(107,158,115,0.3)"
+                stroke-width="1.5"
+                style="animation: float 3s ease-in-out infinite"
+              />
+              <circle
+                cx="165"
+                cy="218"
+                r="3"
+                fill="none"
+                stroke="rgba(107,158,115,0.22)"
+                stroke-width="1"
+                style="animation: float 4.2s ease-in-out 1s infinite"
+              />
+              <circle
+                cx="275"
+                cy="195"
+                r="5"
+                fill="none"
+                stroke="rgba(107,158,115,0.18)"
+                stroke-width="1.5"
+                style="animation: float 3.6s ease-in-out 0.5s infinite"
+              />
+              <circle
+                cx="130"
+                cy="250"
+                r="2.5"
+                fill="none"
+                stroke="rgba(107,158,115,0.2)"
+                stroke-width="1"
+                style="animation: float 5s ease-in-out 2s infinite"
+              />
 
-            <!-- Small fish 3 -->
-            <g style="animation: fishSwim 3.8s ease-in-out 0.3s infinite; transform-origin: 310px 115px;">
-              <ellipse cx="310" cy="115" rx="18" ry="6.5" fill="rgba(107,158,115,0.35)" transform="rotate(-8,310,115)"/>
-              <path d="M294,111 L283,104 L281,111 L283,118 Z" fill="rgba(48,79,57,0.35)" transform="rotate(-8,294,111)"/>
-              <circle cx="326" cy="112" r="1.8" fill="rgba(250,236,211,0.5)"/>
-            </g>
-
-            <!-- Bubbles -->
-            <circle cx="248" cy="145" r="4" fill="none" stroke="rgba(107,158,115,0.3)" stroke-width="1.5" style="animation: float 3s ease-in-out infinite;"/>
-            <circle cx="165" cy="218" r="3" fill="none" stroke="rgba(107,158,115,0.22)" stroke-width="1" style="animation: float 4.2s ease-in-out 1s infinite;"/>
-            <circle cx="275" cy="195" r="5" fill="none" stroke="rgba(107,158,115,0.18)" stroke-width="1.5" style="animation: float 3.6s ease-in-out 0.5s infinite;"/>
-            <circle cx="130" cy="250" r="2.5" fill="none" stroke="rgba(107,158,115,0.2)" stroke-width="1" style="animation: float 5s ease-in-out 2s infinite;"/>
-
-            <!-- Water line -->
-            <path d="M0,310 Q100,295 200,310 Q300,325 400,310" stroke="rgba(48,79,57,0.2)" stroke-width="1.5" fill="none"/>
-          </svg>
-        </div>
-
-        <div class="nature-text reveal">
-          <span class="section-tag">Our Inspiration</span>
-          <h2 class="section-title" id="nature-heading">Embracing Nature's Wisdom</h2>
-          <div class="divider"></div>
-
-          <div class="blockquote">
-            "It was amidst a serene riverside contemplation that the concept of passive morphing technology was conceived, inspired by the innate agility displayed by fish."
+              <!-- Water line -->
+              <path
+                d="M0,310 Q100,295 200,310 Q300,325 400,310"
+                stroke="rgba(48,79,57,0.2)"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
           </div>
 
-          <p>The graceful and efficient movements of fish in water have always been a source of wonder. Whether observing the synchronized dance of a school of fish or the sheer determination of salmon swimming against the current, the underwater realm offers endless inspiration for cutting-edge technologies.</p>
+          <div class="nature-text reveal">
+            <span class="section-tag">Our Inspiration</span>
+            <h2 class="section-title" id="nature-heading">
+              Embracing Nature's Wisdom
+            </h2>
+            <div class="divider"></div>
 
-          <p>As a dedicated advocate of biomimicry, our founder has long been fascinated by the ingenious solutions found in nature — each one more elegant and efficient than the last.</p>
+            <div class="blockquote">
+              "It was amidst a serene riverside contemplation that the concept
+              of passive morphing technology was conceived, inspired by the
+              innate agility displayed by fish."
+            </div>
 
-          <p>By delving into the biomechanics of fish swimming and focusing on the intricate fin-ray patterns of their caudal fins, this natural phenomenon was translated into a practical industrial design. Passive Morphing embodies the essence of innovation at Ex Creatio.</p>
+            <p>
+              The graceful and efficient movements of fish in water have always
+              been a source of wonder. Whether observing the synchronized dance
+              of a school of fish or the sheer determination of salmon swimming
+              against the current, the underwater realm offers endless
+              inspiration for cutting-edge technologies.
+            </p>
+
+            <p>
+              As a dedicated advocate of biomimicry, our founder has long been
+              fascinated by the ingenious solutions found in nature — each one
+              more elegant and efficient than the last.
+            </p>
+
+            <p>
+              By delving into the biomechanics of fish swimming and focusing on
+              the intricate fin-ray patterns of their caudal fins, this natural
+              phenomenon was translated into a practical industrial design.
+              Passive Morphing embodies the essence of innovation at Ex Creatio.
+            </p>
+          </div>
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============================================================
+    <!-- ============================================================
        TECHNOLOGY
   ============================================================ -->
-  <section id="technology" aria-labelledby="technology-heading">
-    <div class="container">
-      <div class="tech-grid">
+    <section id="technology" aria-labelledby="technology-heading">
+      <div class="container">
+        <div class="tech-grid">
+          <div class="tech-text reveal">
+            <span class="section-tag">Patented Innovation</span>
+            <h2 class="section-title" id="technology-heading">
+              What is Passive Morphing Technology?
+            </h2>
+            <div class="divider"></div>
 
-        <div class="tech-text reveal">
-          <span class="section-tag">Patented Innovation</span>
-          <h2 class="section-title" id="technology-heading">What is Passive Morphing Technology?</h2>
-          <div class="divider"></div>
+            <p>
+              <strong>Morphing</strong> refers to a continuous transformation of
+              shape. In the realm of aerodynamics or hydrodynamics, it denotes
+              the ability to undergo a seamless alteration in camber.
+            </p>
 
-          <p><strong>Morphing</strong> refers to a continuous transformation of shape. In the realm of aerodynamics or hydrodynamics, it denotes the ability to undergo a seamless alteration in camber.</p>
+            <p>
+              In the context of this patented innovation,
+              <strong>Passive Morphing</strong> signifies an uninterrupted
+              adjustment of camber brought about by operational conditions. This
+              morphing phenomenon arises from the external forces exerted on the
+              profile by aerodynamic or hydrodynamic pressures.
+            </p>
 
-          <p>In the context of this patented innovation, <strong>Passive Morphing</strong> signifies an uninterrupted adjustment of camber brought about by operational conditions. This morphing phenomenon arises from the external forces exerted on the profile by aerodynamic or hydrodynamic pressures.</p>
+            <p>
+              Notably, there is no internal actuation or deliberate shape
+              control mechanism involved. The configuration of the profile is
+              dictated entirely by external forces and regulated by mechanical
+              frontiers and the angle of attack.
+            </p>
 
-          <p>Notably, there is no internal actuation or deliberate shape control mechanism involved. The configuration of the profile is dictated entirely by external forces and regulated by mechanical frontiers and the angle of attack.</p>
+            <p>
+              This technology can be successfully applied to rigid sails,
+              rudders, and stabilizers.
+            </p>
 
-          <p>This technology can be successfully applied to rigid sails, rudders, and stabilizers.</p>
-
-          <div class="patents-box">
-            <h4>International Patents</h4>
-            <div class="patent-row">
-              <span class="flag">🇫🇷</span>
-              <div>
-                <div>French Patent</div>
-                <div class="pat-id">FR1900981</div>
+            <div class="patents-box">
+              <h4>International Patents</h4>
+              <div class="patent-row">
+                <span class="flag">🇫🇷</span>
+                <div>
+                  <div>French Patent</div>
+                  <div class="pat-id">FR1900981</div>
+                </div>
               </div>
-            </div>
-            <div class="patent-row">
-              <span class="flag">🇺🇸</span>
-              <div>
-                <div>US Patent</div>
-                <div class="pat-id">US17427675</div>
+              <div class="patent-row">
+                <span class="flag">🇺🇸</span>
+                <div>
+                  <div>US Patent</div>
+                  <div class="pat-id">US17427675</div>
+                </div>
               </div>
-            </div>
-            <div class="patent-row">
-              <span class="flag">🇨🇳</span>
-              <div>
-                <div>Chinese Patent</div>
-                <div class="pat-id">ZL 2020800265152</div>
+              <div class="patent-row">
+                <span class="flag">🇨🇳</span>
+                <div>
+                  <div>Chinese Patent</div>
+                  <div class="pat-id">ZL 2020800265152</div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="demo-panels reveal">
+          <div class="demo-panels reveal">
+            <!-- Animated morphing SVG -->
+            <div class="demo-panel">
+              <h4>How It Works — Live Simulation</h4>
+              <svg
+                viewBox="0 0 320 170"
+                xmlns="http://www.w3.org/2000/svg"
+                style="width: 100%; margin-bottom: 0.9rem"
+                aria-label="Passive morphing profile animation"
+              >
+                <!-- Flow lines before -->
+                <path
+                  d="M5,85 C20,85 55,85 115,85"
+                  stroke="rgba(250,236,211,0.18)"
+                  stroke-width="1.5"
+                  fill="none"
+                  stroke-dasharray="5,4"
+                />
+                <path
+                  d="M5,70 C20,70 50,71 115,78"
+                  stroke="rgba(250,236,211,0.1)"
+                  stroke-width="1"
+                  fill="none"
+                  stroke-dasharray="4,4"
+                />
+                <path
+                  d="M5,100 C20,100 50,99 115,92"
+                  stroke="rgba(250,236,211,0.1)"
+                  stroke-width="1"
+                  fill="none"
+                  stroke-dasharray="4,4"
+                />
 
-          <!-- Animated morphing SVG -->
-          <div class="demo-panel">
-            <h4>How It Works — Live Simulation</h4>
-            <svg viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg" style="width:100%; margin-bottom:0.9rem;" aria-label="Passive morphing profile animation">
-              <!-- Flow lines before -->
-              <path d="M5,85 C20,85 55,85 115,85" stroke="rgba(250,236,211,0.18)" stroke-width="1.5" fill="none" stroke-dasharray="5,4"/>
-              <path d="M5,70 C20,70 50,71 115,78" stroke="rgba(250,236,211,0.1)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
-              <path d="M5,100 C20,100 50,99 115,92" stroke="rgba(250,236,211,0.1)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
+                <!-- Flow label -->
+                <text
+                  x="8"
+                  y="80"
+                  font-size="9"
+                  fill="rgba(250,236,211,0.4)"
+                  font-family="Inter, sans-serif"
+                >
+                  Flow →
+                </text>
 
-              <!-- Flow label -->
-              <text x="8" y="80" font-size="9" fill="rgba(250,236,211,0.4)" font-family="Inter, sans-serif">Flow →</text>
-
-              <!-- Morphing profile -->
-              <path fill="rgba(107,158,115,0.45)" stroke="#6b9e73" stroke-width="2">
-                <animate attributeName="d"
-                  dur="4s"
-                  repeatCount="indefinite"
-                  keyTimes="0;0.5;1"
-                  values="
+                <!-- Morphing profile -->
+                <path
+                  fill="rgba(107,158,115,0.45)"
+                  stroke="#6b9e73"
+                  stroke-width="2"
+                >
+                  <animate
+                    attributeName="d"
+                    dur="4s"
+                    repeatCount="indefinite"
+                    keyTimes="0;0.5;1"
+                    values="
                     M115,85 C135,52 205,45 295,78 C205,118 135,120 115,85 Z;
                     M115,85 C135,42 210,36 295,72 C210,126 135,130 115,85 Z;
                     M115,85 C135,52 205,45 295,78 C205,118 135,120 115,85 Z
-                  "/>
-              </path>
+                  "
+                  />
+                </path>
 
-              <!-- Profile label -->
-              <text x="190" y="38" font-size="9" fill="rgba(141,201,154,0.8)" font-family="Inter, sans-serif">Morphing Profile</text>
-              <line x1="190" y1="42" x2="190" y2="52" stroke="rgba(141,201,154,0.4)" stroke-width="1"/>
+                <!-- Profile label -->
+                <text
+                  x="190"
+                  y="38"
+                  font-size="9"
+                  fill="rgba(141,201,154,0.8)"
+                  font-family="Inter, sans-serif"
+                >
+                  Morphing Profile
+                </text>
+                <line
+                  x1="190"
+                  y1="42"
+                  x2="190"
+                  y2="52"
+                  stroke="rgba(141,201,154,0.4)"
+                  stroke-width="1"
+                />
 
-              <!-- Flow after (wake) -->
-              <path d="M295,78 C308,74 316,72 320,71" stroke="rgba(250,236,211,0.18)" stroke-width="1.5" fill="none" stroke-dasharray="5,4"/>
-              <path d="M295,78 C308,84 316,90 320,95" stroke="rgba(250,236,211,0.1)" stroke-width="1" fill="none" stroke-dasharray="4,4"/>
+                <!-- Flow after (wake) -->
+                <path
+                  d="M295,78 C308,74 316,72 320,71"
+                  stroke="rgba(250,236,211,0.18)"
+                  stroke-width="1.5"
+                  fill="none"
+                  stroke-dasharray="5,4"
+                />
+                <path
+                  d="M295,78 C308,84 316,90 320,95"
+                  stroke="rgba(250,236,211,0.1)"
+                  stroke-width="1"
+                  fill="none"
+                  stroke-dasharray="4,4"
+                />
 
-              <!-- Force arrows -->
-              <path d="M175,42 L175,56" stroke="rgba(141,201,154,0.5)" stroke-width="1.5" marker-end="url(#arrowDown)"/>
-              <text x="180" y="52" font-size="8" fill="rgba(141,201,154,0.6)" font-family="Inter">pressure</text>
-            </svg>
-            <p>The profile continuously adapts its camber in response to hydrodynamic or aerodynamic pressure — no actuators, no electronics, pure passive mechanics.</p>
-          </div>
+                <!-- Force arrows -->
+                <path
+                  d="M175,42 L175,56"
+                  stroke="rgba(141,201,154,0.5)"
+                  stroke-width="1.5"
+                  marker-end="url(#arrowDown)"
+                />
+                <text
+                  x="180"
+                  y="52"
+                  font-size="8"
+                  fill="rgba(141,201,154,0.6)"
+                  font-family="Inter"
+                >
+                  pressure
+                </text>
+              </svg>
+              <p>
+                The profile continuously adapts its camber in response to
+                hydrodynamic or aerodynamic pressure — no actuators, no
+                electronics, pure passive mechanics.
+              </p>
+            </div>
 
-          <!-- Applications -->
-          <div class="demo-panel">
-            <h4>Applications</h4>
-            <div class="morph-tags">
-              <span class="morph-tag">Rigid Sails</span>
-              <span class="morph-tag">Rudders</span>
-              <span class="morph-tag">Stabilizers</span>
-              <span class="morph-tag">Aircraft Wings</span>
-              <span class="morph-tag">Wind Turbines</span>
-              <span class="morph-tag">Tidal Turbines</span>
+            <!-- Applications -->
+            <div class="demo-panel">
+              <h4>Applications</h4>
+              <div class="morph-tags">
+                <span class="morph-tag">Rigid Sails</span>
+                <span class="morph-tag">Rudders</span>
+                <span class="morph-tag">Stabilizers</span>
+                <span class="morph-tag">Aircraft Wings</span>
+                <span class="morph-tag">Wind Turbines</span>
+                <span class="morph-tag">Tidal Turbines</span>
+              </div>
             </div>
           </div>
-
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============================================================
+    <!-- ============================================================
        ABOUT
   ============================================================ -->
-  <section id="about" aria-labelledby="about-heading">
-    <div class="container">
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-header reveal">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title" id="about-heading">
+            Driven by Nature, Built for the Future
+          </h2>
+          <div class="divider"></div>
+          <p>
+            Our team of dedicated experts is driven by a passion for mechanics
+            and biomimicry, committed to building a greener and more sustainable
+            future through innovation inspired by nature's timeless solutions.
+          </p>
+        </div>
 
-      <div class="about-header reveal">
-        <span class="section-tag">About Us</span>
-        <h2 class="section-title" id="about-heading">Driven by Nature, Built for the Future</h2>
-        <div class="divider"></div>
-        <p>Our team of dedicated experts is driven by a passion for mechanics and biomimicry, committed to building a greener and more sustainable future through innovation inspired by nature's timeless solutions.</p>
+        <div class="team-grid">
+          <div class="team-card reveal reveal-delay-1">
+            <div class="team-avatar" aria-hidden="true">🔬</div>
+            <div class="team-name">Innovation Team</div>
+            <div class="team-role">R&amp;D / Engineering</div>
+            <p class="team-bio">
+              Dedicated engineers and scientists pushing the boundaries of
+              biomimetic design and fluid dynamics engineering.
+            </p>
+          </div>
+          <div class="team-card reveal reveal-delay-2">
+            <div class="team-avatar" aria-hidden="true">🌿</div>
+            <div class="team-name">Biomimicry Experts</div>
+            <div class="team-role">Science / Research</div>
+            <p class="team-bio">
+              Specialists in translating nature's most elegant mechanisms into
+              patented, functional industrial technologies.
+            </p>
+          </div>
+          <div class="team-card reveal reveal-delay-3">
+            <div class="team-avatar" aria-hidden="true">🚢</div>
+            <div class="team-name">Maritime Division</div>
+            <div class="team-role">Industry / Deployment</div>
+            <p class="team-bio">
+              Industry veterans ensuring seamless integration of Passive
+              Morphing technology with minimal vessel downtime and maximum ROI.
+            </p>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="team-grid">
-        <div class="team-card reveal reveal-delay-1">
-          <div class="team-avatar" aria-hidden="true">🔬</div>
-          <div class="team-name">Innovation Team</div>
-          <div class="team-role">R&amp;D / Engineering</div>
-          <p class="team-bio">Dedicated engineers and scientists pushing the boundaries of biomimetic design and fluid dynamics engineering.</p>
-        </div>
-        <div class="team-card reveal reveal-delay-2">
-          <div class="team-avatar" aria-hidden="true">🌿</div>
-          <div class="team-name">Biomimicry Experts</div>
-          <div class="team-role">Science / Research</div>
-          <p class="team-bio">Specialists in translating nature's most elegant mechanisms into patented, functional industrial technologies.</p>
-        </div>
-        <div class="team-card reveal reveal-delay-3">
-          <div class="team-avatar" aria-hidden="true">🚢</div>
-          <div class="team-name">Maritime Division</div>
-          <div class="team-role">Industry / Deployment</div>
-          <p class="team-bio">Industry veterans ensuring seamless integration of Passive Morphing technology with minimal vessel downtime and maximum ROI.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================================
+    <!-- ============================================================
        CLIENTS
   ============================================================ -->
-  <section id="clients" aria-label="Our clients and partners">
-    <div class="container">
+    <section id="clients" aria-label="Our clients and partners">
+      <div class="container">
+        <p class="clients-header reveal">Trusted by Industry Leaders</p>
 
-      <p class="clients-header reveal">Trusted by Industry Leaders</p>
-
-      <div class="clients-img-wrap reveal" aria-label="Client and partner logos">
-        <img src="client.webp" alt="Ex Creatio clients and partners" loading="lazy">
+        <div
+          class="clients-img-wrap reveal"
+          aria-label="Client and partner logos"
+        >
+          <img
+            src="client.webp"
+            alt="Ex Creatio clients and partners"
+            loading="lazy"
+          />
+        </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- ============================================================
+    <!-- ============================================================
        CONTACT
   ============================================================ -->
-  <section id="contact" aria-labelledby="contact-heading">
-    <div class="container">
-
-      <div class="contact-header reveal">
-        <span class="section-tag">Contact Us</span>
-        <h2 class="section-title" id="contact-heading">Let's Build a Greener Future Together</h2>
-        <div class="divider"></div>
-      </div>
-
-      <div class="contact-grid">
-
-        <div class="contact-info reveal">
-          <p>Ready to transform your fleet or operations with our bio-inspired technology? Get in touch with our team and discover how Passive Morphing can work for you.</p>
-
-          <div class="contact-item">
-            <div class="contact-icon" aria-hidden="true">📞</div>
-            <div>
-              <div class="contact-item-label">Phone</div>
-              <div class="contact-item-value">
-                <a href="tel:+33768688004" style="color:var(--cream); text-decoration:none;">+33 7 68 68 80 04</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon" aria-hidden="true">🏢</div>
-            <div>
-              <div class="contact-item-label">Company</div>
-              <div class="contact-item-value">Ex Creatio</div>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon" aria-hidden="true">📋</div>
-            <div>
-              <div class="contact-item-label">Patents</div>
-              <div class="contact-item-value">France · United States · China</div>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon" aria-hidden="true">🌍</div>
-            <div>
-              <div class="contact-item-label">Focus Areas</div>
-              <div class="contact-item-value">Maritime · Aerospace · Renewable Energy</div>
-            </div>
-          </div>
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-header reveal">
+          <span class="section-tag">Contact Us</span>
+          <h2 class="section-title" id="contact-heading">
+            Let's Build a Greener Future Together
+          </h2>
+          <div class="divider"></div>
         </div>
 
-        <div class="contact-form reveal">
-          <form id="contactForm" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="f-name">Full Name <span aria-hidden="true">*</span></label>
-                <input type="text" id="f-name" name="name" placeholder="Jean Dupont" autocomplete="name" required>
-              </div>
-              <div class="form-group">
-                <label for="f-phone">Phone Number</label>
-                <input type="tel" id="f-phone" name="phone" placeholder="+33 6 00 00 00 00" autocomplete="tel">
-              </div>
-              <div class="form-group">
-                <label for="f-email">Email Address <span aria-hidden="true">*</span></label>
-                <input type="email" id="f-email" name="email" placeholder="jean@compagnie.fr" autocomplete="email" required>
-              </div>
-              <div class="form-group">
-                <label for="f-company">Company</label>
-                <input type="text" id="f-company" name="company" placeholder="Votre entreprise" autocomplete="organization">
-              </div>
-              <div class="form-group full">
-                <label for="f-subject">Subject <span aria-hidden="true">*</span></label>
-                <select id="f-subject" name="subject" required>
-                  <option value="" disabled selected>Select a subject…</option>
-                  <option value="maritime">Maritime Decarbonization</option>
-                  <option value="air">Air Transport Solutions</option>
-                  <option value="renewable">Renewable Energy</option>
-                  <option value="partnership">Partnership Inquiry</option>
-                  <option value="licensing">Technology Licensing</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-group full">
-                <label for="f-message">Your Message <span aria-hidden="true">*</span></label>
-                <textarea id="f-message" name="message" placeholder="Tell us about your project or inquiry…" required></textarea>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p>
+              Ready to transform your fleet or operations with our bio-inspired
+              technology? Get in touch with our team and discover how Passive
+              Morphing can work for you.
+            </p>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div>
+                <div class="contact-item-label">Phone</div>
+                <div class="contact-item-value">
+                  <a
+                    href="tel:+33768688004"
+                    style="color: var(--cream); text-decoration: none"
+                    >+33 7 68 68 80 04</a
+                  >
+                </div>
               </div>
             </div>
 
-            <button type="submit" class="btn-submit" id="submitBtn">Send Message →</button>
-          </form>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">🏢</div>
+              <div>
+                <div class="contact-item-label">Company</div>
+                <div class="contact-item-value">Ex Creatio</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📋</div>
+              <div>
+                <div class="contact-item-label">Patents</div>
+                <div class="contact-item-value">
+                  France · United States · China
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">🌍</div>
+              <div>
+                <div class="contact-item-label">Focus Areas</div>
+                <div class="contact-item-value">
+                  Maritime · Aerospace · Renewable Energy
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form reveal">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-name"
+                    >Full Name <span aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="f-name"
+                    name="name"
+                    placeholder="Jean Dupont"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="f-phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="f-phone"
+                    name="phone"
+                    placeholder="+33 6 00 00 00 00"
+                    autocomplete="tel"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="f-email"
+                    >Email Address <span aria-hidden="true">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="f-email"
+                    name="email"
+                    placeholder="jean@compagnie.fr"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="f-company">Company</label>
+                  <input
+                    type="text"
+                    id="f-company"
+                    name="company"
+                    placeholder="Votre entreprise"
+                    autocomplete="organization"
+                  />
+                </div>
+                <div class="form-group full">
+                  <label for="f-subject"
+                    >Subject <span aria-hidden="true">*</span></label
+                  >
+                  <select id="f-subject" name="subject" required>
+                    <option value="" disabled selected>
+                      Select a subject…
+                    </option>
+                    <option value="maritime">Maritime Decarbonization</option>
+                    <option value="air">Air Transport Solutions</option>
+                    <option value="renewable">Renewable Energy</option>
+                    <option value="partnership">Partnership Inquiry</option>
+                    <option value="licensing">Technology Licensing</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label for="f-message"
+                    >Your Message <span aria-hidden="true">*</span></label
+                  >
+                  <textarea
+                    id="f-message"
+                    name="message"
+                    placeholder="Tell us about your project or inquiry…"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-submit" id="submitBtn">
+                Send Message →
+              </button>
+            </form>
+          </div>
         </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============================================================
+    <!-- ============================================================
        FOOTER
   ============================================================ -->
-  <footer>
-    <div class="footer-logo">
-      <img src="logo.svg" alt="Ex Creatio">
-    </div>
-    <p class="footer-tag">Innovation from Nature · Passive Morphing Technology</p>
+    <footer>
+      <div class="footer-logo">
+        <img src="logo.svg" alt="Ex Creatio" />
+      </div>
+      <p class="footer-tag">
+        Innovation from Nature · Passive Morphing Technology
+      </p>
 
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="#maritime">Maritime</a>
-      <a href="#air">Air Transport</a>
-      <a href="#renewable">Renewables</a>
-      <a href="#nature">Our Vision</a>
-      <a href="#technology">Technology</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#maritime">Maritime</a>
+        <a href="#air">Air Transport</a>
+        <a href="#renewable">Renewables</a>
+        <a href="#nature">Our Vision</a>
+        <a href="#technology">Technology</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-    <hr class="footer-divider">
+      <hr class="footer-divider" />
 
-    <p class="footer-copy">
-      © 2025 Ex Creatio. All rights reserved.<br>
-      French Patent FR1900981 · US Patent US17427675 · Chinese Patent ZL 2020800265152
-    </p>
-  </footer>
+      <p class="footer-copy">
+        © 2025 Ex Creatio. All rights reserved.<br />
+        French Patent FR1900981 · US Patent US17427675 · Chinese Patent ZL
+        2020800265152
+      </p>
+    </footer>
 
-  <!-- ============================================================
+    <!-- ============================================================
        SCRIPTS
   ============================================================ -->
-  <script>
-    'use strict';
+    <script>
+      "use strict";
 
-    /* ---- HERO CANVAS ---- */
-    const canvas = document.getElementById('hero-canvas');
-    const ctx    = canvas.getContext('2d');
-    let W, H;
+      /* ---- HERO CANVAS ---- */
+      const canvas = document.getElementById("hero-canvas");
+      const ctx = canvas.getContext("2d");
+      let W, H;
 
-    function resizeCanvas() {
-      W = canvas.width  = window.innerWidth;
-      H = canvas.height = window.innerHeight;
-    }
-    resizeCanvas();
-    window.addEventListener('resize', resizeCanvas);
-
-    /* Particles */
-    class Particle {
-      constructor() { this.reset(true); }
-      reset(init = false) {
-        this.x  = Math.random() * (W || window.innerWidth);
-        this.y  = init ? Math.random() * (H || window.innerHeight) : (H || window.innerHeight) + 10;
-        this.r  = Math.random() * 1.8 + 0.4;
-        this.vx = (Math.random() - 0.5) * 0.25;
-        this.vy = -(Math.random() * 0.45 + 0.1);
-        this.a  = Math.random() * 0.35 + 0.05;
-        this.life = 0;
-        this.maxLife = Math.random() * 280 + 180;
+      function resizeCanvas() {
+        W = canvas.width = window.innerWidth;
+        H = canvas.height = window.innerHeight;
       }
-      update() {
-        this.x += this.vx;
-        this.y += this.vy;
-        this.life++;
-        if (this.life > this.maxLife || this.y < -10) this.reset();
-      }
-      draw() {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(107,158,115,${this.a})`;
-        ctx.fill();
-      }
-    }
+      resizeCanvas();
+      window.addEventListener("resize", resizeCanvas);
 
-    /* Fish */
-    class Fish {
-      constructor() { this.reset(); }
-      reset() {
-        this.dir   = Math.random() > 0.5 ? 1 : -1;
-        this.x     = this.dir > 0 ? -140 : (W || window.innerWidth) + 140;
-        this.y     = Math.random() * ((H || window.innerHeight) * 0.65) + (H || window.innerHeight) * 0.15;
-        this.speed = (Math.random() * 0.5 + 0.25) * this.dir;
-        this.scale = Math.random() * 0.55 + 0.25;
-        this.alpha = Math.random() * 0.2 + 0.07;
-        this.t     = Math.random() * 100;
-      }
-      update() {
-        this.x += this.speed;
-        this.t += 0.04;
-        if ((this.dir > 0 && this.x > (W || window.innerWidth) + 160) ||
-            (this.dir < 0 && this.x < -160)) this.reset();
-      }
-      draw() {
-        const tw = Math.sin(this.t * 3.2) * 5;
-        ctx.save();
-        ctx.translate(this.x, this.y);
-        ctx.scale(this.scale * this.dir, this.scale);
-        ctx.globalAlpha = this.alpha;
-
-        // Body
-        ctx.beginPath();
-        ctx.ellipse(0, 0, 42, 15, 0, 0, Math.PI * 2);
-        ctx.fillStyle = '#304f39';
-        ctx.fill();
-
-        // Tail
-        ctx.beginPath();
-        ctx.moveTo(-40, 0);
-        ctx.lineTo(-62, -16 + tw);
-        ctx.lineTo(-68, 0);
-        ctx.lineTo(-62, 16 - tw);
-        ctx.closePath();
-        ctx.fillStyle = '#1c3423';
-        ctx.fill();
-
-        // Dorsal fin
-        ctx.beginPath();
-        ctx.moveTo(-5, -15);
-        ctx.quadraticCurveTo(10, -26, 25, -15);
-        ctx.strokeStyle = 'rgba(107,158,115,0.55)';
-        ctx.lineWidth = 1.5;
-        ctx.stroke();
-
-        // Eye
-        ctx.beginPath();
-        ctx.arc(30, -4, 3.2, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(250,236,211,0.85)';
-        ctx.fill();
-        ctx.beginPath();
-        ctx.arc(31, -4, 1.6, 0, Math.PI * 2);
-        ctx.fillStyle = '#0d1f14';
-        ctx.fill();
-
-        ctx.restore();
-      }
-    }
-
-    /* Wave grid */
-    let wt = 0;
-    function drawWaves() {
-      for (let i = 0; i < 5; i++) {
-        ctx.beginPath();
-        for (let x = 0; x <= W; x += 8) {
-          const y = H * 0.45 + i * 55 + Math.sin((x * 0.006) + wt * (0.9 + i * 0.12)) * 18;
-          i === 0 && x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+      /* Particles */
+      class Particle {
+        constructor() {
+          this.reset(true);
         }
-        ctx.strokeStyle = `rgba(48,79,57,${0.07 - i * 0.012})`;
-        ctx.lineWidth = 1.5;
-        ctx.stroke();
-      }
-    }
-
-    const particles = Array.from({ length: 55 }, () => new Particle());
-    const fishArr   = Array.from({ length: 9 },  () => new Fish());
-
-    function loop() {
-      ctx.clearRect(0, 0, W, H);
-      wt += 0.008;
-      drawWaves();
-      particles.forEach(p => { p.update(); p.draw(); });
-      fishArr.forEach(f => { f.update(); f.draw(); });
-      requestAnimationFrame(loop);
-    }
-    loop();
-
-    /* ---- NAVBAR SCROLL ---- */
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 60);
-    }, { passive: true });
-
-    /* ---- HAMBURGER ---- */
-    const hamburger  = document.getElementById('hamburger');
-    const navOverlay = document.getElementById('navOverlay');
-
-    function toggleMenu() {
-      const open = navOverlay.classList.toggle('open');
-      hamburger.classList.toggle('open', open);
-      hamburger.setAttribute('aria-expanded', open);
-      document.body.style.overflow = open ? 'hidden' : '';
-    }
-
-    hamburger.addEventListener('click', toggleMenu);
-    navOverlay.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        navOverlay.classList.remove('open');
-        hamburger.classList.remove('open');
-        hamburger.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      });
-    });
-
-    /* ---- SCROLL REVEAL ---- */
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('visible');
-          revealObserver.unobserve(e.target);
+        reset(init = false) {
+          this.x = Math.random() * (W || window.innerWidth);
+          this.y = init
+            ? Math.random() * (H || window.innerHeight)
+            : (H || window.innerHeight) + 10;
+          this.r = Math.random() * 1.8 + 0.4;
+          this.vx = (Math.random() - 0.5) * 0.25;
+          this.vy = -(Math.random() * 0.45 + 0.1);
+          this.a = Math.random() * 0.35 + 0.05;
+          this.life = 0;
+          this.maxLife = Math.random() * 280 + 180;
         }
-      });
-    }, { threshold: 0.12 });
-
-    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-    /* ---- COUNTER ANIMATION ---- */
-    function animCount(el, target, suffix) {
-      const int = target % 1 !== 0;
-      const dur = 1600;
-      const start = performance.now();
-      function tick(now) {
-        const p = Math.min((now - start) / dur, 1);
-        const ease = 1 - Math.pow(1 - p, 3);
-        const val = target * ease;
-        el.textContent = int
-          ? val.toFixed(1)
-          : Math.round(val).toLocaleString('en');
-        if (p < 1) requestAnimationFrame(tick);
+        update() {
+          this.x += this.vx;
+          this.y += this.vy;
+          this.life++;
+          if (this.life > this.maxLife || this.y < -10) this.reset();
+        }
+        draw() {
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(107,158,115,${this.a})`;
+          ctx.fill();
+        }
       }
-      requestAnimationFrame(tick);
-    }
 
-    const countObserver = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          const numEl = e.target.querySelector('em[data-count]');
-          if (numEl && !numEl.dataset.done) {
-            numEl.dataset.done = '1';
-            const raw = numEl.dataset.count;
-            animCount(numEl, parseFloat(raw));
+      /* Fish */
+      class Fish {
+        constructor() {
+          this.reset();
+        }
+        reset() {
+          this.dir = Math.random() > 0.5 ? 1 : -1;
+          this.x = this.dir > 0 ? -140 : (W || window.innerWidth) + 140;
+          this.y =
+            Math.random() * ((H || window.innerHeight) * 0.65) +
+            (H || window.innerHeight) * 0.15;
+          this.speed = (Math.random() * 0.5 + 0.25) * this.dir;
+          this.scale = Math.random() * 0.55 + 0.25;
+          this.alpha = Math.random() * 0.2 + 0.07;
+          this.t = Math.random() * 100;
+        }
+        update() {
+          this.x += this.speed;
+          this.t += 0.04;
+          if (
+            (this.dir > 0 && this.x > (W || window.innerWidth) + 160) ||
+            (this.dir < 0 && this.x < -160)
+          )
+            this.reset();
+        }
+        draw() {
+          const tw = Math.sin(this.t * 3.2) * 5;
+          ctx.save();
+          ctx.translate(this.x, this.y);
+          ctx.scale(this.scale * this.dir, this.scale);
+          ctx.globalAlpha = this.alpha;
+
+          // Body
+          ctx.beginPath();
+          ctx.ellipse(0, 0, 42, 15, 0, 0, Math.PI * 2);
+          ctx.fillStyle = "#304f39";
+          ctx.fill();
+
+          // Tail
+          ctx.beginPath();
+          ctx.moveTo(-40, 0);
+          ctx.lineTo(-62, -16 + tw);
+          ctx.lineTo(-68, 0);
+          ctx.lineTo(-62, 16 - tw);
+          ctx.closePath();
+          ctx.fillStyle = "#1c3423";
+          ctx.fill();
+
+          // Dorsal fin
+          ctx.beginPath();
+          ctx.moveTo(-5, -15);
+          ctx.quadraticCurveTo(10, -26, 25, -15);
+          ctx.strokeStyle = "rgba(107,158,115,0.55)";
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          // Eye
+          ctx.beginPath();
+          ctx.arc(30, -4, 3.2, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(250,236,211,0.85)";
+          ctx.fill();
+          ctx.beginPath();
+          ctx.arc(31, -4, 1.6, 0, Math.PI * 2);
+          ctx.fillStyle = "#0d1f14";
+          ctx.fill();
+
+          ctx.restore();
+        }
+      }
+
+      /* Wave grid */
+      let wt = 0;
+      function drawWaves() {
+        for (let i = 0; i < 5; i++) {
+          ctx.beginPath();
+          for (let x = 0; x <= W; x += 8) {
+            const y =
+              H * 0.45 +
+              i * 55 +
+              Math.sin(x * 0.006 + wt * (0.9 + i * 0.12)) * 18;
+            i === 0 && x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
           }
+          ctx.strokeStyle = `rgba(48,79,57,${0.07 - i * 0.012})`;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
         }
+      }
+
+      const particles = Array.from({ length: 55 }, () => new Particle());
+      const fishArr = Array.from({ length: 9 }, () => new Fish());
+
+      function loop() {
+        ctx.clearRect(0, 0, W, H);
+        wt += 0.008;
+        drawWaves();
+        particles.forEach((p) => {
+          p.update();
+          p.draw();
+        });
+        fishArr.forEach((f) => {
+          f.update();
+          f.draw();
+        });
+        requestAnimationFrame(loop);
+      }
+      loop();
+
+      /* ---- NAVBAR SCROLL ---- */
+      const navbar = document.getElementById("navbar");
+      window.addEventListener(
+        "scroll",
+        () => {
+          navbar.classList.toggle("scrolled", window.scrollY > 60);
+        },
+        { passive: true },
+      );
+
+      /* ---- HAMBURGER ---- */
+      const hamburger = document.getElementById("hamburger");
+      const navOverlay = document.getElementById("navOverlay");
+
+      function toggleMenu() {
+        const open = navOverlay.classList.toggle("open");
+        hamburger.classList.toggle("open", open);
+        hamburger.setAttribute("aria-expanded", open);
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+
+      hamburger.addEventListener("click", toggleMenu);
+      navOverlay.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          navOverlay.classList.remove("open");
+          hamburger.classList.remove("open");
+          hamburger.setAttribute("aria-expanded", "false");
+          document.body.style.overflow = "";
+        });
       });
-    }, { threshold: 0.4 });
 
-    document.querySelectorAll('.stat-card').forEach(el => countObserver.observe(el));
+      /* ---- SCROLL REVEAL ---- */
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("visible");
+              revealObserver.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
 
-    /* ---- CONTACT FORM ---- */
-    document.getElementById('contactForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const btn = document.getElementById('submitBtn');
-      btn.disabled = true;
-      btn.textContent = 'Sending…';
-      // Simulate send (replace with actual form submission logic)
-      setTimeout(() => {
-        btn.textContent = 'Message Sent ✓';
-        btn.style.background = '#6b9e73';
-        btn.style.color = '#fff';
-        this.reset();
-        setTimeout(() => {
-          btn.textContent = 'Send Message →';
-          btn.style.background = '';
-          btn.style.color = '';
-          btn.disabled = false;
-        }, 3500);
-      }, 1000);
-    });
-  </script>
+      document
+        .querySelectorAll(".reveal")
+        .forEach((el) => revealObserver.observe(el));
 
-</body>
+      /* ---- COUNTER ANIMATION ---- */
+      function animCount(el, target, suffix) {
+        const int = target % 1 !== 0;
+        const dur = 1600;
+        const start = performance.now();
+        function tick(now) {
+          const p = Math.min((now - start) / dur, 1);
+          const ease = 1 - Math.pow(1 - p, 3);
+          const val = target * ease;
+          el.textContent = int
+            ? val.toFixed(1)
+            : Math.round(val).toLocaleString("en");
+          if (p < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }
+
+      const countObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              const numEl = e.target.querySelector("em[data-count]");
+              if (numEl && !numEl.dataset.done) {
+                numEl.dataset.done = "1";
+                const raw = numEl.dataset.count;
+                animCount(numEl, parseFloat(raw));
+              }
+            }
+          });
+        },
+        { threshold: 0.4 },
+      );
+
+      document
+        .querySelectorAll(".stat-card")
+        .forEach((el) => countObserver.observe(el));
+
+      /* ---- CONTACT FORM ---- */
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const btn = document.getElementById("submitBtn");
+          btn.disabled = true;
+          btn.textContent = "Sending…";
+          // Simulate send (replace with actual form submission logic)
+          setTimeout(() => {
+            btn.textContent = "Message Sent ✓";
+            btn.style.background = "#6b9e73";
+            btn.style.color = "#fff";
+            this.reset();
+            setTimeout(() => {
+              btn.textContent = "Send Message →";
+              btn.style.background = "";
+              btn.style.color = "";
+              btn.disabled = false;
+            }, 3500);
+          }, 1000);
+        });
+    </script>
+  </body>
 </html>
